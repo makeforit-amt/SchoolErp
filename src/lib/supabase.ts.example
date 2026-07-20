@@ -1,0 +1,43 @@
+// Supabase / Lovable Cloud client — ACTIVATE when the backend is live.
+//
+// 1. Install:   bun add @supabase/supabase-js
+// 2. Set env (Lovable Cloud injects these, or add to .env):
+//      VITE_SUPABASE_URL=...
+//      VITE_SUPABASE_ANON_KEY=...
+// 3. Rename this file to `supabase.ts`.
+//
+// RLS (see supabase/migrations/0001_init_multitenant.sql) scopes every query to
+// the caller's tenant automatically — the browser client can never read another
+// school's data even though all schools share one database.
+
+import { createClient } from "@supabase/supabase-js";
+
+const url = import.meta.env.VITE_SUPABASE_URL as string;
+const anonKey = import.meta.env.VITE_SUPABASE_ANON_KEY as string;
+
+export const supabase = createClient(url, anonKey, {
+  auth: { persistSession: true, autoRefreshToken: true },
+});
+
+// Example — resolve the active tenant from the DB by slug (replaces the static
+// registry in src/config/tenants.ts once live):
+//
+//   export async function fetchTenant(slug: string) {
+//     const { data } = await supabase
+//       .from("tenants")
+//       .select("*")
+//       .eq("slug", slug)
+//       .single();
+//     return data;
+//   }
+//
+// Example — real auth to replace src/lib/demo-auth.ts:
+//
+//   export async function signIn(email: string, password: string) {
+//     return supabase.auth.signInWithPassword({ email, password });
+//   }
+//   export async function signOut() {
+//     return supabase.auth.signOut();
+//   }
+//   // On sign-in, read role + tenant_id from the `profiles` row (auto-created
+//   // by the on_auth_user_created trigger) and route to that role's dashboard.

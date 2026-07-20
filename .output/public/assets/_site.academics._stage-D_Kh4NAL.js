@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-DUAcabCT.js";import{t}from"./simple-page-Bowc1_sZ.js";var n=e(),r=()=>(0,n.jsx)(t,{title:`Page not found`,breadcrumbs:[{label:`Home`,to:`/`},{label:`Academics`,to:`/academics`}],children:(0,n.jsx)(`p`,{children:`The page you are looking for does not exist.`})});export{r as notFoundComponent};
