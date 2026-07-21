@@ -9,241 +9,226 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
-import { Route as SiteRouteImport } from './routes/_site'
-import { Route as AuthRouteImport } from './routes/_auth'
 import { Route as AppRouteImport } from './routes/_app'
-import { Route as SiteIndexRouteImport } from './routes/_site.index'
-import { Route as SiteVisionMissionRouteImport } from './routes/_site.vision-mission'
-import { Route as SiteVirtualTourRouteImport } from './routes/_site.virtual-tour'
-import { Route as SiteVideoGalleryRouteImport } from './routes/_site.video-gallery'
-import { Route as SiteTransportRouteImport } from './routes/_site.transport'
-import { Route as SiteToppersRouteImport } from './routes/_site.toppers'
-import { Route as SiteTermsRouteImport } from './routes/_site.terms'
-import { Route as SiteStudentSafetyRouteImport } from './routes/_site.student-safety'
-import { Route as SiteSportsRouteImport } from './routes/_site.sports'
-import { Route as SitePublicDisclosureRouteImport } from './routes/_site.public-disclosure'
-import { Route as SitePrivacyRouteImport } from './routes/_site.privacy'
-import { Route as SitePrincipalMessageRouteImport } from './routes/_site.principal-message'
-import { Route as SitePoliciesRouteImport } from './routes/_site.policies'
-import { Route as SiteNewsRouteImport } from './routes/_site.news'
-import { Route as SiteMandatoryDisclosureRouteImport } from './routes/_site.mandatory-disclosure'
-import { Route as SiteLibraryRouteImport } from './routes/_site.library'
-import { Route as SiteLeadershipRouteImport } from './routes/_site.leadership'
-import { Route as SiteLabsRouteImport } from './routes/_site.labs'
-import { Route as SiteInfrastructureRouteImport } from './routes/_site.infrastructure'
-import { Route as SiteHousesRouteImport } from './routes/_site.houses'
-import { Route as SiteHostelRouteImport } from './routes/_site.hostel'
-import { Route as SiteHistoryRouteImport } from './routes/_site.history'
-import { Route as SiteHealthCounsellingRouteImport } from './routes/_site.health-counselling'
-import { Route as SiteGalleryRouteImport } from './routes/_site.gallery'
-import { Route as SiteFounderMessageRouteImport } from './routes/_site.founder-message'
-import { Route as SiteFacilitiesRouteImport } from './routes/_site.facilities'
-import { Route as SiteEventsRouteImport } from './routes/_site.events'
-import { Route as SiteDownloadsRouteImport } from './routes/_site.downloads'
-import { Route as SiteCreativeArtsRouteImport } from './routes/_site.creative-arts'
-import { Route as SiteCorrespondentMessageRouteImport } from './routes/_site.correspondent-message'
-import { Route as SiteContactRouteImport } from './routes/_site.contact'
-import { Route as SiteClubsRouteImport } from './routes/_site.clubs'
-import { Route as SiteCircularsRouteImport } from './routes/_site.circulars'
-import { Route as SiteChairmanMessageRouteImport } from './routes/_site.chairman-message'
-import { Route as SiteCareersRouteImport } from './routes/_site.careers'
-import { Route as SiteCampusLifeRouteImport } from './routes/_site.campus-life'
-import { Route as SiteAlumniRouteImport } from './routes/_site.alumni'
-import { Route as SiteAdmissionsRouteImport } from './routes/_site.admissions'
-import { Route as SiteAchievementsRouteImport } from './routes/_site.achievements'
-import { Route as SiteAcademicsRouteImport } from './routes/_site.academics'
-import { Route as SiteAboutRouteImport } from './routes/_site.about'
-import { Route as AuthVerifyOtpRouteImport } from './routes/_auth.verify-otp'
-import { Route as AuthResetPasswordRouteImport } from './routes/_auth.reset-password'
-import { Route as AuthLoginRouteImport } from './routes/_auth.login'
-import { Route as AuthForgotPasswordRouteImport } from './routes/_auth.forgot-password'
-import { Route as AppTeachersRouteImport } from './routes/_app.teachers'
-import { Route as AppStudentsRouteImport } from './routes/_app.students'
-import { Route as AppReportsRouteImport } from './routes/_app.reports'
-import { Route as AppPtmRouteImport } from './routes/_app.ptm'
-import { Route as AppParentsRouteImport } from './routes/_app.parents'
-import { Route as AppMasterRouteImport } from './routes/_app.master'
-import { Route as AppFeesRouteImport } from './routes/_app.fees'
-import { Route as AppEmployeesRouteImport } from './routes/_app.employees'
-import { Route as AppAttendanceRouteImport } from './routes/_app.attendance'
+import { Route as AuthRouteImport } from './routes/_auth'
+import { Route as SiteRouteImport } from './routes/_site'
 import { Route as AppAllocationsRouteImport } from './routes/_app.allocations'
-import { Route as AppDashboardIndexRouteImport } from './routes/_app.dashboard.index'
-import { Route as SitePoliciesPolicyRouteImport } from './routes/_site.policies.$policy'
-import { Route as SiteAdmissionsProcessRouteImport } from './routes/_site.admissions.process'
-import { Route as SiteAdmissionsFeeStructureRouteImport } from './routes/_site.admissions.fee-structure'
-import { Route as SiteAdmissionsFaqRouteImport } from './routes/_site.admissions.faq'
-import { Route as SiteAdmissionsEligibilityRouteImport } from './routes/_site.admissions.eligibility'
-import { Route as SiteAdmissionsApplyRouteImport } from './routes/_site.admissions.apply'
-import { Route as SiteAcademicsStageRouteImport } from './routes/_site.academics.$stage'
-import { Route as AppTeachersNewRouteImport } from './routes/_app.teachers.new'
-import { Route as AppTeachersIdRouteImport } from './routes/_app.teachers.$id'
-import { Route as AppStudentsNewRouteImport } from './routes/_app.students.new'
-import { Route as AppStudentsIdRouteImport } from './routes/_app.students.$id'
-import { Route as AppParentsIdRouteImport } from './routes/_app.parents.$id'
-import { Route as AppModuleSlugRouteImport } from './routes/_app.module.$slug'
-import { Route as AppMasterCategoryRouteImport } from './routes/_app.master.$category'
-import { Route as AppEmployeesNewRouteImport } from './routes/_app.employees.new'
-import { Route as AppDashboardRoleRouteImport } from './routes/_app.dashboard.$role'
+import { Route as AppAttendanceRouteImport } from './routes/_app.attendance'
+import { Route as AppEmployeesRouteImport } from './routes/_app.employees'
+import { Route as AppFeesRouteImport } from './routes/_app.fees'
+import { Route as AppMasterRouteImport } from './routes/_app.master'
+import { Route as AppParentsRouteImport } from './routes/_app.parents'
+import { Route as AppPtmRouteImport } from './routes/_app.ptm'
+import { Route as AppReportsRouteImport } from './routes/_app.reports'
+import { Route as AppStudentsRouteImport } from './routes/_app.students'
+import { Route as AppTeachersRouteImport } from './routes/_app.teachers'
+import { Route as AuthForgotPasswordRouteImport } from './routes/_auth.forgot-password'
+import { Route as AuthLoginRouteImport } from './routes/_auth.login'
+import { Route as AuthResetPasswordRouteImport } from './routes/_auth.reset-password'
+import { Route as AuthVerifyOtpRouteImport } from './routes/_auth.verify-otp'
+import { Route as SiteIndexRouteImport } from './routes/_site.index'
+import { Route as SiteAboutRouteImport } from './routes/_site.about'
+import { Route as SiteAcademicsRouteImport } from './routes/_site.academics'
+import { Route as SiteAchievementsRouteImport } from './routes/_site.achievements'
+import { Route as SiteAdmissionsRouteImport } from './routes/_site.admissions'
+import { Route as SiteAlumniRouteImport } from './routes/_site.alumni'
+import { Route as SiteCampusLifeRouteImport } from './routes/_site.campus-life'
+import { Route as SiteCareersRouteImport } from './routes/_site.careers'
+import { Route as SiteChairmanMessageRouteImport } from './routes/_site.chairman-message'
+import { Route as SiteCircularsRouteImport } from './routes/_site.circulars'
+import { Route as SiteClubsRouteImport } from './routes/_site.clubs'
+import { Route as SiteContactRouteImport } from './routes/_site.contact'
+import { Route as SiteCorrespondentMessageRouteImport } from './routes/_site.correspondent-message'
+import { Route as SiteCreativeArtsRouteImport } from './routes/_site.creative-arts'
+import { Route as SiteDownloadsRouteImport } from './routes/_site.downloads'
+import { Route as SiteEventsRouteImport } from './routes/_site.events'
+import { Route as SiteFacilitiesRouteImport } from './routes/_site.facilities'
+import { Route as SiteFounderMessageRouteImport } from './routes/_site.founder-message'
+import { Route as SiteGalleryRouteImport } from './routes/_site.gallery'
+import { Route as SiteHealthCounsellingRouteImport } from './routes/_site.health-counselling'
+import { Route as SiteHistoryRouteImport } from './routes/_site.history'
+import { Route as SiteHostelRouteImport } from './routes/_site.hostel'
+import { Route as SiteHousesRouteImport } from './routes/_site.houses'
+import { Route as SiteInfrastructureRouteImport } from './routes/_site.infrastructure'
+import { Route as SiteLabsRouteImport } from './routes/_site.labs'
+import { Route as SiteLeadershipRouteImport } from './routes/_site.leadership'
+import { Route as SiteLibraryRouteImport } from './routes/_site.library'
+import { Route as SiteMandatoryDisclosureRouteImport } from './routes/_site.mandatory-disclosure'
+import { Route as SiteNewsRouteImport } from './routes/_site.news'
+import { Route as SitePoliciesRouteImport } from './routes/_site.policies'
+import { Route as SitePrincipalMessageRouteImport } from './routes/_site.principal-message'
+import { Route as SitePrivacyRouteImport } from './routes/_site.privacy'
+import { Route as SitePublicDisclosureRouteImport } from './routes/_site.public-disclosure'
+import { Route as SiteSportsRouteImport } from './routes/_site.sports'
+import { Route as SiteStudentSafetyRouteImport } from './routes/_site.student-safety'
+import { Route as SiteTermsRouteImport } from './routes/_site.terms'
+import { Route as SiteToppersRouteImport } from './routes/_site.toppers'
+import { Route as SiteTransportRouteImport } from './routes/_site.transport'
+import { Route as SiteVideoGalleryRouteImport } from './routes/_site.video-gallery'
+import { Route as SiteVirtualTourRouteImport } from './routes/_site.virtual-tour'
+import { Route as SiteVisionMissionRouteImport } from './routes/_site.vision-mission'
 import { Route as AppAllocationsTimetableRouteImport } from './routes/_app.allocations.timetable'
-import { Route as AppAllocationsTimetableTeachersRouteImport } from './routes/_app.allocations.timetable.teachers'
+import { Route as AppDashboardIndexRouteImport } from './routes/_app.dashboard.index'
+import { Route as AppDashboardRoleRouteImport } from './routes/_app.dashboard.$role'
+import { Route as AppEmployeesNewRouteImport } from './routes/_app.employees.new'
+import { Route as AppMasterCategoryRouteImport } from './routes/_app.master.$category'
+import { Route as AppModuleSlugRouteImport } from './routes/_app.module.$slug'
+import { Route as AppParentsIdRouteImport } from './routes/_app.parents.$id'
+import { Route as AppStudentsIdRouteImport } from './routes/_app.students.$id'
+import { Route as AppStudentsNewRouteImport } from './routes/_app.students.new'
+import { Route as AppTeachersIdRouteImport } from './routes/_app.teachers.$id'
+import { Route as AppTeachersNewRouteImport } from './routes/_app.teachers.new'
+import { Route as SiteAcademicsStageRouteImport } from './routes/_site.academics.$stage'
+import { Route as SiteAdmissionsApplyRouteImport } from './routes/_site.admissions.apply'
+import { Route as SiteAdmissionsEligibilityRouteImport } from './routes/_site.admissions.eligibility'
+import { Route as SiteAdmissionsFaqRouteImport } from './routes/_site.admissions.faq'
+import { Route as SiteAdmissionsFeeStructureRouteImport } from './routes/_site.admissions.fee-structure'
+import { Route as SiteAdmissionsProcessRouteImport } from './routes/_site.admissions.process'
+import { Route as SitePoliciesPolicyRouteImport } from './routes/_site.policies.$policy'
 import { Route as AppAllocationsTimetableClassesRouteImport } from './routes/_app.allocations.timetable.classes'
+import { Route as AppAllocationsTimetableTeachersRouteImport } from './routes/_app.allocations.timetable.teachers'
 import { Route as AppFeesStudentIdAdmissionRouteImport } from './routes/_app.fees.student.$id.admission'
 
-const SiteRoute = SiteRouteImport.update({
-  id: '/_site',
+const AppRoute = AppRouteImport.update({
+  id: '/_app',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AuthRoute = AuthRouteImport.update({
   id: '/_auth',
   getParentRoute: () => rootRouteImport,
 } as any)
-const AppRoute = AppRouteImport.update({
-  id: '/_app',
+const SiteRoute = SiteRouteImport.update({
+  id: '/_site',
   getParentRoute: () => rootRouteImport,
+} as any)
+const AppAllocationsRoute = AppAllocationsRouteImport.update({
+  id: '/allocations',
+  path: '/allocations',
+  getParentRoute: () => AppRoute,
+} as any)
+const AppAttendanceRoute = AppAttendanceRouteImport.update({
+  id: '/attendance',
+  path: '/attendance',
+  getParentRoute: () => AppRoute,
+} as any)
+const AppEmployeesRoute = AppEmployeesRouteImport.update({
+  id: '/employees',
+  path: '/employees',
+  getParentRoute: () => AppRoute,
+} as any)
+const AppFeesRoute = AppFeesRouteImport.update({
+  id: '/fees',
+  path: '/fees',
+  getParentRoute: () => AppRoute,
+} as any)
+const AppMasterRoute = AppMasterRouteImport.update({
+  id: '/master',
+  path: '/master',
+  getParentRoute: () => AppRoute,
+} as any)
+const AppParentsRoute = AppParentsRouteImport.update({
+  id: '/parents',
+  path: '/parents',
+  getParentRoute: () => AppRoute,
+} as any)
+const AppPtmRoute = AppPtmRouteImport.update({
+  id: '/ptm',
+  path: '/ptm',
+  getParentRoute: () => AppRoute,
+} as any)
+const AppReportsRoute = AppReportsRouteImport.update({
+  id: '/reports',
+  path: '/reports',
+  getParentRoute: () => AppRoute,
+} as any)
+const AppStudentsRoute = AppStudentsRouteImport.update({
+  id: '/students',
+  path: '/students',
+  getParentRoute: () => AppRoute,
+} as any)
+const AppTeachersRoute = AppTeachersRouteImport.update({
+  id: '/teachers',
+  path: '/teachers',
+  getParentRoute: () => AppRoute,
+} as any)
+const AuthForgotPasswordRoute = AuthForgotPasswordRouteImport.update({
+  id: '/forgot-password',
+  path: '/forgot-password',
+  getParentRoute: () => AuthRoute,
+} as any)
+const AuthLoginRoute = AuthLoginRouteImport.update({
+  id: '/login',
+  path: '/login',
+  getParentRoute: () => AuthRoute,
+} as any)
+const AuthResetPasswordRoute = AuthResetPasswordRouteImport.update({
+  id: '/reset-password',
+  path: '/reset-password',
+  getParentRoute: () => AuthRoute,
+} as any)
+const AuthVerifyOtpRoute = AuthVerifyOtpRouteImport.update({
+  id: '/verify-otp',
+  path: '/verify-otp',
+  getParentRoute: () => AuthRoute,
 } as any)
 const SiteIndexRoute = SiteIndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => SiteRoute,
 } as any)
-const SiteVisionMissionRoute = SiteVisionMissionRouteImport.update({
-  id: '/vision-mission',
-  path: '/vision-mission',
+const SiteAboutRoute = SiteAboutRouteImport.update({
+  id: '/about',
+  path: '/about',
   getParentRoute: () => SiteRoute,
 } as any)
-const SiteVirtualTourRoute = SiteVirtualTourRouteImport.update({
-  id: '/virtual-tour',
-  path: '/virtual-tour',
+const SiteAcademicsRoute = SiteAcademicsRouteImport.update({
+  id: '/academics',
+  path: '/academics',
   getParentRoute: () => SiteRoute,
 } as any)
-const SiteVideoGalleryRoute = SiteVideoGalleryRouteImport.update({
-  id: '/video-gallery',
-  path: '/video-gallery',
+const SiteAchievementsRoute = SiteAchievementsRouteImport.update({
+  id: '/achievements',
+  path: '/achievements',
   getParentRoute: () => SiteRoute,
 } as any)
-const SiteTransportRoute = SiteTransportRouteImport.update({
-  id: '/transport',
-  path: '/transport',
+const SiteAdmissionsRoute = SiteAdmissionsRouteImport.update({
+  id: '/admissions',
+  path: '/admissions',
   getParentRoute: () => SiteRoute,
 } as any)
-const SiteToppersRoute = SiteToppersRouteImport.update({
-  id: '/toppers',
-  path: '/toppers',
+const SiteAlumniRoute = SiteAlumniRouteImport.update({
+  id: '/alumni',
+  path: '/alumni',
   getParentRoute: () => SiteRoute,
 } as any)
-const SiteTermsRoute = SiteTermsRouteImport.update({
-  id: '/terms',
-  path: '/terms',
+const SiteCampusLifeRoute = SiteCampusLifeRouteImport.update({
+  id: '/campus-life',
+  path: '/campus-life',
   getParentRoute: () => SiteRoute,
 } as any)
-const SiteStudentSafetyRoute = SiteStudentSafetyRouteImport.update({
-  id: '/student-safety',
-  path: '/student-safety',
+const SiteCareersRoute = SiteCareersRouteImport.update({
+  id: '/careers',
+  path: '/careers',
   getParentRoute: () => SiteRoute,
 } as any)
-const SiteSportsRoute = SiteSportsRouteImport.update({
-  id: '/sports',
-  path: '/sports',
+const SiteChairmanMessageRoute = SiteChairmanMessageRouteImport.update({
+  id: '/chairman-message',
+  path: '/chairman-message',
   getParentRoute: () => SiteRoute,
 } as any)
-const SitePublicDisclosureRoute = SitePublicDisclosureRouteImport.update({
-  id: '/public-disclosure',
-  path: '/public-disclosure',
+const SiteCircularsRoute = SiteCircularsRouteImport.update({
+  id: '/circulars',
+  path: '/circulars',
   getParentRoute: () => SiteRoute,
 } as any)
-const SitePrivacyRoute = SitePrivacyRouteImport.update({
-  id: '/privacy',
-  path: '/privacy',
+const SiteClubsRoute = SiteClubsRouteImport.update({
+  id: '/clubs',
+  path: '/clubs',
   getParentRoute: () => SiteRoute,
 } as any)
-const SitePrincipalMessageRoute = SitePrincipalMessageRouteImport.update({
-  id: '/principal-message',
-  path: '/principal-message',
-  getParentRoute: () => SiteRoute,
-} as any)
-const SitePoliciesRoute = SitePoliciesRouteImport.update({
-  id: '/policies',
-  path: '/policies',
-  getParentRoute: () => SiteRoute,
-} as any)
-const SiteNewsRoute = SiteNewsRouteImport.update({
-  id: '/news',
-  path: '/news',
-  getParentRoute: () => SiteRoute,
-} as any)
-const SiteMandatoryDisclosureRoute = SiteMandatoryDisclosureRouteImport.update({
-  id: '/mandatory-disclosure',
-  path: '/mandatory-disclosure',
-  getParentRoute: () => SiteRoute,
-} as any)
-const SiteLibraryRoute = SiteLibraryRouteImport.update({
-  id: '/library',
-  path: '/library',
-  getParentRoute: () => SiteRoute,
-} as any)
-const SiteLeadershipRoute = SiteLeadershipRouteImport.update({
-  id: '/leadership',
-  path: '/leadership',
-  getParentRoute: () => SiteRoute,
-} as any)
-const SiteLabsRoute = SiteLabsRouteImport.update({
-  id: '/labs',
-  path: '/labs',
-  getParentRoute: () => SiteRoute,
-} as any)
-const SiteInfrastructureRoute = SiteInfrastructureRouteImport.update({
-  id: '/infrastructure',
-  path: '/infrastructure',
-  getParentRoute: () => SiteRoute,
-} as any)
-const SiteHousesRoute = SiteHousesRouteImport.update({
-  id: '/houses',
-  path: '/houses',
-  getParentRoute: () => SiteRoute,
-} as any)
-const SiteHostelRoute = SiteHostelRouteImport.update({
-  id: '/hostel',
-  path: '/hostel',
-  getParentRoute: () => SiteRoute,
-} as any)
-const SiteHistoryRoute = SiteHistoryRouteImport.update({
-  id: '/history',
-  path: '/history',
-  getParentRoute: () => SiteRoute,
-} as any)
-const SiteHealthCounsellingRoute = SiteHealthCounsellingRouteImport.update({
-  id: '/health-counselling',
-  path: '/health-counselling',
-  getParentRoute: () => SiteRoute,
-} as any)
-const SiteGalleryRoute = SiteGalleryRouteImport.update({
-  id: '/gallery',
-  path: '/gallery',
-  getParentRoute: () => SiteRoute,
-} as any)
-const SiteFounderMessageRoute = SiteFounderMessageRouteImport.update({
-  id: '/founder-message',
-  path: '/founder-message',
-  getParentRoute: () => SiteRoute,
-} as any)
-const SiteFacilitiesRoute = SiteFacilitiesRouteImport.update({
-  id: '/facilities',
-  path: '/facilities',
-  getParentRoute: () => SiteRoute,
-} as any)
-const SiteEventsRoute = SiteEventsRouteImport.update({
-  id: '/events',
-  path: '/events',
-  getParentRoute: () => SiteRoute,
-} as any)
-const SiteDownloadsRoute = SiteDownloadsRouteImport.update({
-  id: '/downloads',
-  path: '/downloads',
-  getParentRoute: () => SiteRoute,
-} as any)
-const SiteCreativeArtsRoute = SiteCreativeArtsRouteImport.update({
-  id: '/creative-arts',
-  path: '/creative-arts',
+const SiteContactRoute = SiteContactRouteImport.update({
+  id: '/contact',
+  path: '/contact',
   getParentRoute: () => SiteRoute,
 } as any)
 const SiteCorrespondentMessageRoute =
@@ -252,155 +237,209 @@ const SiteCorrespondentMessageRoute =
     path: '/correspondent-message',
     getParentRoute: () => SiteRoute,
   } as any)
-const SiteContactRoute = SiteContactRouteImport.update({
-  id: '/contact',
-  path: '/contact',
+const SiteCreativeArtsRoute = SiteCreativeArtsRouteImport.update({
+  id: '/creative-arts',
+  path: '/creative-arts',
   getParentRoute: () => SiteRoute,
 } as any)
-const SiteClubsRoute = SiteClubsRouteImport.update({
-  id: '/clubs',
-  path: '/clubs',
+const SiteDownloadsRoute = SiteDownloadsRouteImport.update({
+  id: '/downloads',
+  path: '/downloads',
   getParentRoute: () => SiteRoute,
 } as any)
-const SiteCircularsRoute = SiteCircularsRouteImport.update({
-  id: '/circulars',
-  path: '/circulars',
+const SiteEventsRoute = SiteEventsRouteImport.update({
+  id: '/events',
+  path: '/events',
   getParentRoute: () => SiteRoute,
 } as any)
-const SiteChairmanMessageRoute = SiteChairmanMessageRouteImport.update({
-  id: '/chairman-message',
-  path: '/chairman-message',
+const SiteFacilitiesRoute = SiteFacilitiesRouteImport.update({
+  id: '/facilities',
+  path: '/facilities',
   getParentRoute: () => SiteRoute,
 } as any)
-const SiteCareersRoute = SiteCareersRouteImport.update({
-  id: '/careers',
-  path: '/careers',
+const SiteFounderMessageRoute = SiteFounderMessageRouteImport.update({
+  id: '/founder-message',
+  path: '/founder-message',
   getParentRoute: () => SiteRoute,
 } as any)
-const SiteCampusLifeRoute = SiteCampusLifeRouteImport.update({
-  id: '/campus-life',
-  path: '/campus-life',
+const SiteGalleryRoute = SiteGalleryRouteImport.update({
+  id: '/gallery',
+  path: '/gallery',
   getParentRoute: () => SiteRoute,
 } as any)
-const SiteAlumniRoute = SiteAlumniRouteImport.update({
-  id: '/alumni',
-  path: '/alumni',
+const SiteHealthCounsellingRoute = SiteHealthCounsellingRouteImport.update({
+  id: '/health-counselling',
+  path: '/health-counselling',
   getParentRoute: () => SiteRoute,
 } as any)
-const SiteAdmissionsRoute = SiteAdmissionsRouteImport.update({
-  id: '/admissions',
-  path: '/admissions',
+const SiteHistoryRoute = SiteHistoryRouteImport.update({
+  id: '/history',
+  path: '/history',
   getParentRoute: () => SiteRoute,
 } as any)
-const SiteAchievementsRoute = SiteAchievementsRouteImport.update({
-  id: '/achievements',
-  path: '/achievements',
+const SiteHostelRoute = SiteHostelRouteImport.update({
+  id: '/hostel',
+  path: '/hostel',
   getParentRoute: () => SiteRoute,
 } as any)
-const SiteAcademicsRoute = SiteAcademicsRouteImport.update({
-  id: '/academics',
-  path: '/academics',
+const SiteHousesRoute = SiteHousesRouteImport.update({
+  id: '/houses',
+  path: '/houses',
   getParentRoute: () => SiteRoute,
 } as any)
-const SiteAboutRoute = SiteAboutRouteImport.update({
-  id: '/about',
-  path: '/about',
+const SiteInfrastructureRoute = SiteInfrastructureRouteImport.update({
+  id: '/infrastructure',
+  path: '/infrastructure',
   getParentRoute: () => SiteRoute,
 } as any)
-const AuthVerifyOtpRoute = AuthVerifyOtpRouteImport.update({
-  id: '/verify-otp',
-  path: '/verify-otp',
-  getParentRoute: () => AuthRoute,
+const SiteLabsRoute = SiteLabsRouteImport.update({
+  id: '/labs',
+  path: '/labs',
+  getParentRoute: () => SiteRoute,
 } as any)
-const AuthResetPasswordRoute = AuthResetPasswordRouteImport.update({
-  id: '/reset-password',
-  path: '/reset-password',
-  getParentRoute: () => AuthRoute,
+const SiteLeadershipRoute = SiteLeadershipRouteImport.update({
+  id: '/leadership',
+  path: '/leadership',
+  getParentRoute: () => SiteRoute,
 } as any)
-const AuthLoginRoute = AuthLoginRouteImport.update({
-  id: '/login',
-  path: '/login',
-  getParentRoute: () => AuthRoute,
+const SiteLibraryRoute = SiteLibraryRouteImport.update({
+  id: '/library',
+  path: '/library',
+  getParentRoute: () => SiteRoute,
 } as any)
-const AuthForgotPasswordRoute = AuthForgotPasswordRouteImport.update({
-  id: '/forgot-password',
-  path: '/forgot-password',
-  getParentRoute: () => AuthRoute,
+const SiteMandatoryDisclosureRoute = SiteMandatoryDisclosureRouteImport.update({
+  id: '/mandatory-disclosure',
+  path: '/mandatory-disclosure',
+  getParentRoute: () => SiteRoute,
 } as any)
-const AppTeachersRoute = AppTeachersRouteImport.update({
-  id: '/teachers',
-  path: '/teachers',
-  getParentRoute: () => AppRoute,
+const SiteNewsRoute = SiteNewsRouteImport.update({
+  id: '/news',
+  path: '/news',
+  getParentRoute: () => SiteRoute,
 } as any)
-const AppStudentsRoute = AppStudentsRouteImport.update({
-  id: '/students',
-  path: '/students',
-  getParentRoute: () => AppRoute,
+const SitePoliciesRoute = SitePoliciesRouteImport.update({
+  id: '/policies',
+  path: '/policies',
+  getParentRoute: () => SiteRoute,
 } as any)
-const AppReportsRoute = AppReportsRouteImport.update({
-  id: '/reports',
-  path: '/reports',
-  getParentRoute: () => AppRoute,
+const SitePrincipalMessageRoute = SitePrincipalMessageRouteImport.update({
+  id: '/principal-message',
+  path: '/principal-message',
+  getParentRoute: () => SiteRoute,
 } as any)
-const AppPtmRoute = AppPtmRouteImport.update({
-  id: '/ptm',
-  path: '/ptm',
-  getParentRoute: () => AppRoute,
+const SitePrivacyRoute = SitePrivacyRouteImport.update({
+  id: '/privacy',
+  path: '/privacy',
+  getParentRoute: () => SiteRoute,
 } as any)
-const AppParentsRoute = AppParentsRouteImport.update({
-  id: '/parents',
-  path: '/parents',
-  getParentRoute: () => AppRoute,
+const SitePublicDisclosureRoute = SitePublicDisclosureRouteImport.update({
+  id: '/public-disclosure',
+  path: '/public-disclosure',
+  getParentRoute: () => SiteRoute,
 } as any)
-const AppMasterRoute = AppMasterRouteImport.update({
-  id: '/master',
-  path: '/master',
-  getParentRoute: () => AppRoute,
+const SiteSportsRoute = SiteSportsRouteImport.update({
+  id: '/sports',
+  path: '/sports',
+  getParentRoute: () => SiteRoute,
 } as any)
-const AppFeesRoute = AppFeesRouteImport.update({
-  id: '/fees',
-  path: '/fees',
-  getParentRoute: () => AppRoute,
+const SiteStudentSafetyRoute = SiteStudentSafetyRouteImport.update({
+  id: '/student-safety',
+  path: '/student-safety',
+  getParentRoute: () => SiteRoute,
 } as any)
-const AppEmployeesRoute = AppEmployeesRouteImport.update({
-  id: '/employees',
-  path: '/employees',
-  getParentRoute: () => AppRoute,
+const SiteTermsRoute = SiteTermsRouteImport.update({
+  id: '/terms',
+  path: '/terms',
+  getParentRoute: () => SiteRoute,
 } as any)
-const AppAttendanceRoute = AppAttendanceRouteImport.update({
-  id: '/attendance',
-  path: '/attendance',
-  getParentRoute: () => AppRoute,
+const SiteToppersRoute = SiteToppersRouteImport.update({
+  id: '/toppers',
+  path: '/toppers',
+  getParentRoute: () => SiteRoute,
 } as any)
-const AppAllocationsRoute = AppAllocationsRouteImport.update({
-  id: '/allocations',
-  path: '/allocations',
-  getParentRoute: () => AppRoute,
+const SiteTransportRoute = SiteTransportRouteImport.update({
+  id: '/transport',
+  path: '/transport',
+  getParentRoute: () => SiteRoute,
+} as any)
+const SiteVideoGalleryRoute = SiteVideoGalleryRouteImport.update({
+  id: '/video-gallery',
+  path: '/video-gallery',
+  getParentRoute: () => SiteRoute,
+} as any)
+const SiteVirtualTourRoute = SiteVirtualTourRouteImport.update({
+  id: '/virtual-tour',
+  path: '/virtual-tour',
+  getParentRoute: () => SiteRoute,
+} as any)
+const SiteVisionMissionRoute = SiteVisionMissionRouteImport.update({
+  id: '/vision-mission',
+  path: '/vision-mission',
+  getParentRoute: () => SiteRoute,
+} as any)
+const AppAllocationsTimetableRoute = AppAllocationsTimetableRouteImport.update({
+  id: '/timetable',
+  path: '/timetable',
+  getParentRoute: () => AppAllocationsRoute,
 } as any)
 const AppDashboardIndexRoute = AppDashboardIndexRouteImport.update({
   id: '/dashboard/',
   path: '/dashboard/',
   getParentRoute: () => AppRoute,
 } as any)
-const SitePoliciesPolicyRoute = SitePoliciesPolicyRouteImport.update({
-  id: '/$policy',
-  path: '/$policy',
-  getParentRoute: () => SitePoliciesRoute,
+const AppDashboardRoleRoute = AppDashboardRoleRouteImport.update({
+  id: '/dashboard/$role',
+  path: '/dashboard/$role',
+  getParentRoute: () => AppRoute,
 } as any)
-const SiteAdmissionsProcessRoute = SiteAdmissionsProcessRouteImport.update({
-  id: '/process',
-  path: '/process',
-  getParentRoute: () => SiteAdmissionsRoute,
+const AppEmployeesNewRoute = AppEmployeesNewRouteImport.update({
+  id: '/new',
+  path: '/new',
+  getParentRoute: () => AppEmployeesRoute,
 } as any)
-const SiteAdmissionsFeeStructureRoute =
-  SiteAdmissionsFeeStructureRouteImport.update({
-    id: '/fee-structure',
-    path: '/fee-structure',
-    getParentRoute: () => SiteAdmissionsRoute,
-  } as any)
-const SiteAdmissionsFaqRoute = SiteAdmissionsFaqRouteImport.update({
-  id: '/faq',
-  path: '/faq',
+const AppMasterCategoryRoute = AppMasterCategoryRouteImport.update({
+  id: '/$category',
+  path: '/$category',
+  getParentRoute: () => AppMasterRoute,
+} as any)
+const AppModuleSlugRoute = AppModuleSlugRouteImport.update({
+  id: '/module/$slug',
+  path: '/module/$slug',
+  getParentRoute: () => AppRoute,
+} as any)
+const AppParentsIdRoute = AppParentsIdRouteImport.update({
+  id: '/$id',
+  path: '/$id',
+  getParentRoute: () => AppParentsRoute,
+} as any)
+const AppStudentsIdRoute = AppStudentsIdRouteImport.update({
+  id: '/$id',
+  path: '/$id',
+  getParentRoute: () => AppStudentsRoute,
+} as any)
+const AppStudentsNewRoute = AppStudentsNewRouteImport.update({
+  id: '/new',
+  path: '/new',
+  getParentRoute: () => AppStudentsRoute,
+} as any)
+const AppTeachersIdRoute = AppTeachersIdRouteImport.update({
+  id: '/$id',
+  path: '/$id',
+  getParentRoute: () => AppTeachersRoute,
+} as any)
+const AppTeachersNewRoute = AppTeachersNewRouteImport.update({
+  id: '/new',
+  path: '/new',
+  getParentRoute: () => AppTeachersRoute,
+} as any)
+const SiteAcademicsStageRoute = SiteAcademicsStageRouteImport.update({
+  id: '/$stage',
+  path: '/$stage',
+  getParentRoute: () => SiteAcademicsRoute,
+} as any)
+const SiteAdmissionsApplyRoute = SiteAdmissionsApplyRouteImport.update({
+  id: '/apply',
+  path: '/apply',
   getParentRoute: () => SiteAdmissionsRoute,
 } as any)
 const SiteAdmissionsEligibilityRoute =
@@ -409,76 +448,37 @@ const SiteAdmissionsEligibilityRoute =
     path: '/eligibility',
     getParentRoute: () => SiteAdmissionsRoute,
   } as any)
-const SiteAdmissionsApplyRoute = SiteAdmissionsApplyRouteImport.update({
-  id: '/apply',
-  path: '/apply',
+const SiteAdmissionsFaqRoute = SiteAdmissionsFaqRouteImport.update({
+  id: '/faq',
+  path: '/faq',
   getParentRoute: () => SiteAdmissionsRoute,
 } as any)
-const SiteAcademicsStageRoute = SiteAcademicsStageRouteImport.update({
-  id: '/$stage',
-  path: '/$stage',
-  getParentRoute: () => SiteAcademicsRoute,
-} as any)
-const AppTeachersNewRoute = AppTeachersNewRouteImport.update({
-  id: '/new',
-  path: '/new',
-  getParentRoute: () => AppTeachersRoute,
-} as any)
-const AppTeachersIdRoute = AppTeachersIdRouteImport.update({
-  id: '/$id',
-  path: '/$id',
-  getParentRoute: () => AppTeachersRoute,
-} as any)
-const AppStudentsNewRoute = AppStudentsNewRouteImport.update({
-  id: '/new',
-  path: '/new',
-  getParentRoute: () => AppStudentsRoute,
-} as any)
-const AppStudentsIdRoute = AppStudentsIdRouteImport.update({
-  id: '/$id',
-  path: '/$id',
-  getParentRoute: () => AppStudentsRoute,
-} as any)
-const AppParentsIdRoute = AppParentsIdRouteImport.update({
-  id: '/$id',
-  path: '/$id',
-  getParentRoute: () => AppParentsRoute,
-} as any)
-const AppModuleSlugRoute = AppModuleSlugRouteImport.update({
-  id: '/module/$slug',
-  path: '/module/$slug',
-  getParentRoute: () => AppRoute,
-} as any)
-const AppMasterCategoryRoute = AppMasterCategoryRouteImport.update({
-  id: '/$category',
-  path: '/$category',
-  getParentRoute: () => AppMasterRoute,
-} as any)
-const AppEmployeesNewRoute = AppEmployeesNewRouteImport.update({
-  id: '/new',
-  path: '/new',
-  getParentRoute: () => AppEmployeesRoute,
-} as any)
-const AppDashboardRoleRoute = AppDashboardRoleRouteImport.update({
-  id: '/dashboard/$role',
-  path: '/dashboard/$role',
-  getParentRoute: () => AppRoute,
-} as any)
-const AppAllocationsTimetableRoute = AppAllocationsTimetableRouteImport.update({
-  id: '/timetable',
-  path: '/timetable',
-  getParentRoute: () => AppAllocationsRoute,
-} as any)
-const AppAllocationsTimetableTeachersRoute =
-  AppAllocationsTimetableTeachersRouteImport.update({
-    id: '/teachers',
-    path: '/teachers',
-    getParentRoute: () => AppAllocationsTimetableRoute,
+const SiteAdmissionsFeeStructureRoute =
+  SiteAdmissionsFeeStructureRouteImport.update({
+    id: '/fee-structure',
+    path: '/fee-structure',
+    getParentRoute: () => SiteAdmissionsRoute,
   } as any)
+const SiteAdmissionsProcessRoute = SiteAdmissionsProcessRouteImport.update({
+  id: '/process',
+  path: '/process',
+  getParentRoute: () => SiteAdmissionsRoute,
+} as any)
+const SitePoliciesPolicyRoute = SitePoliciesPolicyRouteImport.update({
+  id: '/$policy',
+  path: '/$policy',
+  getParentRoute: () => SitePoliciesRoute,
+} as any)
 const AppAllocationsTimetableClassesRoute =
   AppAllocationsTimetableClassesRouteImport.update({
     id: '/classes',
     path: '/classes',
+    getParentRoute: () => AppAllocationsTimetableRoute,
+  } as any)
+const AppAllocationsTimetableTeachersRoute =
+  AppAllocationsTimetableTeachersRouteImport.update({
+    id: '/teachers',
+    path: '/teachers',
     getParentRoute: () => AppAllocationsTimetableRoute,
   } as any)
 const AppFeesStudentIdAdmissionRoute =
@@ -974,11 +974,11 @@ export interface RootRouteChildren {
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
-    '/_site': {
-      id: '/_site'
+    '/_app': {
+      id: '/_app'
       path: ''
       fullPath: '/'
-      preLoaderRoute: typeof SiteRouteImport
+      preLoaderRoute: typeof AppRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/_auth': {
@@ -988,382 +988,18 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AuthRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/_app': {
-      id: '/_app'
+    '/_site': {
+      id: '/_site'
       path: ''
       fullPath: '/'
-      preLoaderRoute: typeof AppRouteImport
+      preLoaderRoute: typeof SiteRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/_site/': {
-      id: '/_site/'
-      path: '/'
-      fullPath: '/'
-      preLoaderRoute: typeof SiteIndexRouteImport
-      parentRoute: typeof SiteRoute
-    }
-    '/_site/vision-mission': {
-      id: '/_site/vision-mission'
-      path: '/vision-mission'
-      fullPath: '/vision-mission'
-      preLoaderRoute: typeof SiteVisionMissionRouteImport
-      parentRoute: typeof SiteRoute
-    }
-    '/_site/virtual-tour': {
-      id: '/_site/virtual-tour'
-      path: '/virtual-tour'
-      fullPath: '/virtual-tour'
-      preLoaderRoute: typeof SiteVirtualTourRouteImport
-      parentRoute: typeof SiteRoute
-    }
-    '/_site/video-gallery': {
-      id: '/_site/video-gallery'
-      path: '/video-gallery'
-      fullPath: '/video-gallery'
-      preLoaderRoute: typeof SiteVideoGalleryRouteImport
-      parentRoute: typeof SiteRoute
-    }
-    '/_site/transport': {
-      id: '/_site/transport'
-      path: '/transport'
-      fullPath: '/transport'
-      preLoaderRoute: typeof SiteTransportRouteImport
-      parentRoute: typeof SiteRoute
-    }
-    '/_site/toppers': {
-      id: '/_site/toppers'
-      path: '/toppers'
-      fullPath: '/toppers'
-      preLoaderRoute: typeof SiteToppersRouteImport
-      parentRoute: typeof SiteRoute
-    }
-    '/_site/terms': {
-      id: '/_site/terms'
-      path: '/terms'
-      fullPath: '/terms'
-      preLoaderRoute: typeof SiteTermsRouteImport
-      parentRoute: typeof SiteRoute
-    }
-    '/_site/student-safety': {
-      id: '/_site/student-safety'
-      path: '/student-safety'
-      fullPath: '/student-safety'
-      preLoaderRoute: typeof SiteStudentSafetyRouteImport
-      parentRoute: typeof SiteRoute
-    }
-    '/_site/sports': {
-      id: '/_site/sports'
-      path: '/sports'
-      fullPath: '/sports'
-      preLoaderRoute: typeof SiteSportsRouteImport
-      parentRoute: typeof SiteRoute
-    }
-    '/_site/public-disclosure': {
-      id: '/_site/public-disclosure'
-      path: '/public-disclosure'
-      fullPath: '/public-disclosure'
-      preLoaderRoute: typeof SitePublicDisclosureRouteImport
-      parentRoute: typeof SiteRoute
-    }
-    '/_site/privacy': {
-      id: '/_site/privacy'
-      path: '/privacy'
-      fullPath: '/privacy'
-      preLoaderRoute: typeof SitePrivacyRouteImport
-      parentRoute: typeof SiteRoute
-    }
-    '/_site/principal-message': {
-      id: '/_site/principal-message'
-      path: '/principal-message'
-      fullPath: '/principal-message'
-      preLoaderRoute: typeof SitePrincipalMessageRouteImport
-      parentRoute: typeof SiteRoute
-    }
-    '/_site/policies': {
-      id: '/_site/policies'
-      path: '/policies'
-      fullPath: '/policies'
-      preLoaderRoute: typeof SitePoliciesRouteImport
-      parentRoute: typeof SiteRoute
-    }
-    '/_site/news': {
-      id: '/_site/news'
-      path: '/news'
-      fullPath: '/news'
-      preLoaderRoute: typeof SiteNewsRouteImport
-      parentRoute: typeof SiteRoute
-    }
-    '/_site/mandatory-disclosure': {
-      id: '/_site/mandatory-disclosure'
-      path: '/mandatory-disclosure'
-      fullPath: '/mandatory-disclosure'
-      preLoaderRoute: typeof SiteMandatoryDisclosureRouteImport
-      parentRoute: typeof SiteRoute
-    }
-    '/_site/library': {
-      id: '/_site/library'
-      path: '/library'
-      fullPath: '/library'
-      preLoaderRoute: typeof SiteLibraryRouteImport
-      parentRoute: typeof SiteRoute
-    }
-    '/_site/leadership': {
-      id: '/_site/leadership'
-      path: '/leadership'
-      fullPath: '/leadership'
-      preLoaderRoute: typeof SiteLeadershipRouteImport
-      parentRoute: typeof SiteRoute
-    }
-    '/_site/labs': {
-      id: '/_site/labs'
-      path: '/labs'
-      fullPath: '/labs'
-      preLoaderRoute: typeof SiteLabsRouteImport
-      parentRoute: typeof SiteRoute
-    }
-    '/_site/infrastructure': {
-      id: '/_site/infrastructure'
-      path: '/infrastructure'
-      fullPath: '/infrastructure'
-      preLoaderRoute: typeof SiteInfrastructureRouteImport
-      parentRoute: typeof SiteRoute
-    }
-    '/_site/houses': {
-      id: '/_site/houses'
-      path: '/houses'
-      fullPath: '/houses'
-      preLoaderRoute: typeof SiteHousesRouteImport
-      parentRoute: typeof SiteRoute
-    }
-    '/_site/hostel': {
-      id: '/_site/hostel'
-      path: '/hostel'
-      fullPath: '/hostel'
-      preLoaderRoute: typeof SiteHostelRouteImport
-      parentRoute: typeof SiteRoute
-    }
-    '/_site/history': {
-      id: '/_site/history'
-      path: '/history'
-      fullPath: '/history'
-      preLoaderRoute: typeof SiteHistoryRouteImport
-      parentRoute: typeof SiteRoute
-    }
-    '/_site/health-counselling': {
-      id: '/_site/health-counselling'
-      path: '/health-counselling'
-      fullPath: '/health-counselling'
-      preLoaderRoute: typeof SiteHealthCounsellingRouteImport
-      parentRoute: typeof SiteRoute
-    }
-    '/_site/gallery': {
-      id: '/_site/gallery'
-      path: '/gallery'
-      fullPath: '/gallery'
-      preLoaderRoute: typeof SiteGalleryRouteImport
-      parentRoute: typeof SiteRoute
-    }
-    '/_site/founder-message': {
-      id: '/_site/founder-message'
-      path: '/founder-message'
-      fullPath: '/founder-message'
-      preLoaderRoute: typeof SiteFounderMessageRouteImport
-      parentRoute: typeof SiteRoute
-    }
-    '/_site/facilities': {
-      id: '/_site/facilities'
-      path: '/facilities'
-      fullPath: '/facilities'
-      preLoaderRoute: typeof SiteFacilitiesRouteImport
-      parentRoute: typeof SiteRoute
-    }
-    '/_site/events': {
-      id: '/_site/events'
-      path: '/events'
-      fullPath: '/events'
-      preLoaderRoute: typeof SiteEventsRouteImport
-      parentRoute: typeof SiteRoute
-    }
-    '/_site/downloads': {
-      id: '/_site/downloads'
-      path: '/downloads'
-      fullPath: '/downloads'
-      preLoaderRoute: typeof SiteDownloadsRouteImport
-      parentRoute: typeof SiteRoute
-    }
-    '/_site/creative-arts': {
-      id: '/_site/creative-arts'
-      path: '/creative-arts'
-      fullPath: '/creative-arts'
-      preLoaderRoute: typeof SiteCreativeArtsRouteImport
-      parentRoute: typeof SiteRoute
-    }
-    '/_site/correspondent-message': {
-      id: '/_site/correspondent-message'
-      path: '/correspondent-message'
-      fullPath: '/correspondent-message'
-      preLoaderRoute: typeof SiteCorrespondentMessageRouteImport
-      parentRoute: typeof SiteRoute
-    }
-    '/_site/contact': {
-      id: '/_site/contact'
-      path: '/contact'
-      fullPath: '/contact'
-      preLoaderRoute: typeof SiteContactRouteImport
-      parentRoute: typeof SiteRoute
-    }
-    '/_site/clubs': {
-      id: '/_site/clubs'
-      path: '/clubs'
-      fullPath: '/clubs'
-      preLoaderRoute: typeof SiteClubsRouteImport
-      parentRoute: typeof SiteRoute
-    }
-    '/_site/circulars': {
-      id: '/_site/circulars'
-      path: '/circulars'
-      fullPath: '/circulars'
-      preLoaderRoute: typeof SiteCircularsRouteImport
-      parentRoute: typeof SiteRoute
-    }
-    '/_site/chairman-message': {
-      id: '/_site/chairman-message'
-      path: '/chairman-message'
-      fullPath: '/chairman-message'
-      preLoaderRoute: typeof SiteChairmanMessageRouteImport
-      parentRoute: typeof SiteRoute
-    }
-    '/_site/careers': {
-      id: '/_site/careers'
-      path: '/careers'
-      fullPath: '/careers'
-      preLoaderRoute: typeof SiteCareersRouteImport
-      parentRoute: typeof SiteRoute
-    }
-    '/_site/campus-life': {
-      id: '/_site/campus-life'
-      path: '/campus-life'
-      fullPath: '/campus-life'
-      preLoaderRoute: typeof SiteCampusLifeRouteImport
-      parentRoute: typeof SiteRoute
-    }
-    '/_site/alumni': {
-      id: '/_site/alumni'
-      path: '/alumni'
-      fullPath: '/alumni'
-      preLoaderRoute: typeof SiteAlumniRouteImport
-      parentRoute: typeof SiteRoute
-    }
-    '/_site/admissions': {
-      id: '/_site/admissions'
-      path: '/admissions'
-      fullPath: '/admissions'
-      preLoaderRoute: typeof SiteAdmissionsRouteImport
-      parentRoute: typeof SiteRoute
-    }
-    '/_site/achievements': {
-      id: '/_site/achievements'
-      path: '/achievements'
-      fullPath: '/achievements'
-      preLoaderRoute: typeof SiteAchievementsRouteImport
-      parentRoute: typeof SiteRoute
-    }
-    '/_site/academics': {
-      id: '/_site/academics'
-      path: '/academics'
-      fullPath: '/academics'
-      preLoaderRoute: typeof SiteAcademicsRouteImport
-      parentRoute: typeof SiteRoute
-    }
-    '/_site/about': {
-      id: '/_site/about'
-      path: '/about'
-      fullPath: '/about'
-      preLoaderRoute: typeof SiteAboutRouteImport
-      parentRoute: typeof SiteRoute
-    }
-    '/_auth/verify-otp': {
-      id: '/_auth/verify-otp'
-      path: '/verify-otp'
-      fullPath: '/verify-otp'
-      preLoaderRoute: typeof AuthVerifyOtpRouteImport
-      parentRoute: typeof AuthRoute
-    }
-    '/_auth/reset-password': {
-      id: '/_auth/reset-password'
-      path: '/reset-password'
-      fullPath: '/reset-password'
-      preLoaderRoute: typeof AuthResetPasswordRouteImport
-      parentRoute: typeof AuthRoute
-    }
-    '/_auth/login': {
-      id: '/_auth/login'
-      path: '/login'
-      fullPath: '/login'
-      preLoaderRoute: typeof AuthLoginRouteImport
-      parentRoute: typeof AuthRoute
-    }
-    '/_auth/forgot-password': {
-      id: '/_auth/forgot-password'
-      path: '/forgot-password'
-      fullPath: '/forgot-password'
-      preLoaderRoute: typeof AuthForgotPasswordRouteImport
-      parentRoute: typeof AuthRoute
-    }
-    '/_app/teachers': {
-      id: '/_app/teachers'
-      path: '/teachers'
-      fullPath: '/teachers'
-      preLoaderRoute: typeof AppTeachersRouteImport
-      parentRoute: typeof AppRoute
-    }
-    '/_app/students': {
-      id: '/_app/students'
-      path: '/students'
-      fullPath: '/students'
-      preLoaderRoute: typeof AppStudentsRouteImport
-      parentRoute: typeof AppRoute
-    }
-    '/_app/reports': {
-      id: '/_app/reports'
-      path: '/reports'
-      fullPath: '/reports'
-      preLoaderRoute: typeof AppReportsRouteImport
-      parentRoute: typeof AppRoute
-    }
-    '/_app/ptm': {
-      id: '/_app/ptm'
-      path: '/ptm'
-      fullPath: '/ptm'
-      preLoaderRoute: typeof AppPtmRouteImport
-      parentRoute: typeof AppRoute
-    }
-    '/_app/parents': {
-      id: '/_app/parents'
-      path: '/parents'
-      fullPath: '/parents'
-      preLoaderRoute: typeof AppParentsRouteImport
-      parentRoute: typeof AppRoute
-    }
-    '/_app/master': {
-      id: '/_app/master'
-      path: '/master'
-      fullPath: '/master'
-      preLoaderRoute: typeof AppMasterRouteImport
-      parentRoute: typeof AppRoute
-    }
-    '/_app/fees': {
-      id: '/_app/fees'
-      path: '/fees'
-      fullPath: '/fees'
-      preLoaderRoute: typeof AppFeesRouteImport
-      parentRoute: typeof AppRoute
-    }
-    '/_app/employees': {
-      id: '/_app/employees'
-      path: '/employees'
-      fullPath: '/employees'
-      preLoaderRoute: typeof AppEmployeesRouteImport
+    '/_app/allocations': {
+      id: '/_app/allocations'
+      path: '/allocations'
+      fullPath: '/allocations'
+      preLoaderRoute: typeof AppAllocationsRouteImport
       parentRoute: typeof AppRoute
     }
     '/_app/attendance': {
@@ -1373,12 +1009,383 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AppAttendanceRouteImport
       parentRoute: typeof AppRoute
     }
-    '/_app/allocations': {
-      id: '/_app/allocations'
-      path: '/allocations'
-      fullPath: '/allocations'
-      preLoaderRoute: typeof AppAllocationsRouteImport
+    '/_app/employees': {
+      id: '/_app/employees'
+      path: '/employees'
+      fullPath: '/employees'
+      preLoaderRoute: typeof AppEmployeesRouteImport
       parentRoute: typeof AppRoute
+    }
+    '/_app/fees': {
+      id: '/_app/fees'
+      path: '/fees'
+      fullPath: '/fees'
+      preLoaderRoute: typeof AppFeesRouteImport
+      parentRoute: typeof AppRoute
+    }
+    '/_app/master': {
+      id: '/_app/master'
+      path: '/master'
+      fullPath: '/master'
+      preLoaderRoute: typeof AppMasterRouteImport
+      parentRoute: typeof AppRoute
+    }
+    '/_app/parents': {
+      id: '/_app/parents'
+      path: '/parents'
+      fullPath: '/parents'
+      preLoaderRoute: typeof AppParentsRouteImport
+      parentRoute: typeof AppRoute
+    }
+    '/_app/ptm': {
+      id: '/_app/ptm'
+      path: '/ptm'
+      fullPath: '/ptm'
+      preLoaderRoute: typeof AppPtmRouteImport
+      parentRoute: typeof AppRoute
+    }
+    '/_app/reports': {
+      id: '/_app/reports'
+      path: '/reports'
+      fullPath: '/reports'
+      preLoaderRoute: typeof AppReportsRouteImport
+      parentRoute: typeof AppRoute
+    }
+    '/_app/students': {
+      id: '/_app/students'
+      path: '/students'
+      fullPath: '/students'
+      preLoaderRoute: typeof AppStudentsRouteImport
+      parentRoute: typeof AppRoute
+    }
+    '/_app/teachers': {
+      id: '/_app/teachers'
+      path: '/teachers'
+      fullPath: '/teachers'
+      preLoaderRoute: typeof AppTeachersRouteImport
+      parentRoute: typeof AppRoute
+    }
+    '/_auth/forgot-password': {
+      id: '/_auth/forgot-password'
+      path: '/forgot-password'
+      fullPath: '/forgot-password'
+      preLoaderRoute: typeof AuthForgotPasswordRouteImport
+      parentRoute: typeof AuthRoute
+    }
+    '/_auth/login': {
+      id: '/_auth/login'
+      path: '/login'
+      fullPath: '/login'
+      preLoaderRoute: typeof AuthLoginRouteImport
+      parentRoute: typeof AuthRoute
+    }
+    '/_auth/reset-password': {
+      id: '/_auth/reset-password'
+      path: '/reset-password'
+      fullPath: '/reset-password'
+      preLoaderRoute: typeof AuthResetPasswordRouteImport
+      parentRoute: typeof AuthRoute
+    }
+    '/_auth/verify-otp': {
+      id: '/_auth/verify-otp'
+      path: '/verify-otp'
+      fullPath: '/verify-otp'
+      preLoaderRoute: typeof AuthVerifyOtpRouteImport
+      parentRoute: typeof AuthRoute
+    }
+    '/_site/': {
+      id: '/_site/'
+      path: '/'
+      fullPath: '/'
+      preLoaderRoute: typeof SiteIndexRouteImport
+      parentRoute: typeof SiteRoute
+    }
+    '/_site/about': {
+      id: '/_site/about'
+      path: '/about'
+      fullPath: '/about'
+      preLoaderRoute: typeof SiteAboutRouteImport
+      parentRoute: typeof SiteRoute
+    }
+    '/_site/academics': {
+      id: '/_site/academics'
+      path: '/academics'
+      fullPath: '/academics'
+      preLoaderRoute: typeof SiteAcademicsRouteImport
+      parentRoute: typeof SiteRoute
+    }
+    '/_site/achievements': {
+      id: '/_site/achievements'
+      path: '/achievements'
+      fullPath: '/achievements'
+      preLoaderRoute: typeof SiteAchievementsRouteImport
+      parentRoute: typeof SiteRoute
+    }
+    '/_site/admissions': {
+      id: '/_site/admissions'
+      path: '/admissions'
+      fullPath: '/admissions'
+      preLoaderRoute: typeof SiteAdmissionsRouteImport
+      parentRoute: typeof SiteRoute
+    }
+    '/_site/alumni': {
+      id: '/_site/alumni'
+      path: '/alumni'
+      fullPath: '/alumni'
+      preLoaderRoute: typeof SiteAlumniRouteImport
+      parentRoute: typeof SiteRoute
+    }
+    '/_site/campus-life': {
+      id: '/_site/campus-life'
+      path: '/campus-life'
+      fullPath: '/campus-life'
+      preLoaderRoute: typeof SiteCampusLifeRouteImport
+      parentRoute: typeof SiteRoute
+    }
+    '/_site/careers': {
+      id: '/_site/careers'
+      path: '/careers'
+      fullPath: '/careers'
+      preLoaderRoute: typeof SiteCareersRouteImport
+      parentRoute: typeof SiteRoute
+    }
+    '/_site/chairman-message': {
+      id: '/_site/chairman-message'
+      path: '/chairman-message'
+      fullPath: '/chairman-message'
+      preLoaderRoute: typeof SiteChairmanMessageRouteImport
+      parentRoute: typeof SiteRoute
+    }
+    '/_site/circulars': {
+      id: '/_site/circulars'
+      path: '/circulars'
+      fullPath: '/circulars'
+      preLoaderRoute: typeof SiteCircularsRouteImport
+      parentRoute: typeof SiteRoute
+    }
+    '/_site/clubs': {
+      id: '/_site/clubs'
+      path: '/clubs'
+      fullPath: '/clubs'
+      preLoaderRoute: typeof SiteClubsRouteImport
+      parentRoute: typeof SiteRoute
+    }
+    '/_site/contact': {
+      id: '/_site/contact'
+      path: '/contact'
+      fullPath: '/contact'
+      preLoaderRoute: typeof SiteContactRouteImport
+      parentRoute: typeof SiteRoute
+    }
+    '/_site/correspondent-message': {
+      id: '/_site/correspondent-message'
+      path: '/correspondent-message'
+      fullPath: '/correspondent-message'
+      preLoaderRoute: typeof SiteCorrespondentMessageRouteImport
+      parentRoute: typeof SiteRoute
+    }
+    '/_site/creative-arts': {
+      id: '/_site/creative-arts'
+      path: '/creative-arts'
+      fullPath: '/creative-arts'
+      preLoaderRoute: typeof SiteCreativeArtsRouteImport
+      parentRoute: typeof SiteRoute
+    }
+    '/_site/downloads': {
+      id: '/_site/downloads'
+      path: '/downloads'
+      fullPath: '/downloads'
+      preLoaderRoute: typeof SiteDownloadsRouteImport
+      parentRoute: typeof SiteRoute
+    }
+    '/_site/events': {
+      id: '/_site/events'
+      path: '/events'
+      fullPath: '/events'
+      preLoaderRoute: typeof SiteEventsRouteImport
+      parentRoute: typeof SiteRoute
+    }
+    '/_site/facilities': {
+      id: '/_site/facilities'
+      path: '/facilities'
+      fullPath: '/facilities'
+      preLoaderRoute: typeof SiteFacilitiesRouteImport
+      parentRoute: typeof SiteRoute
+    }
+    '/_site/founder-message': {
+      id: '/_site/founder-message'
+      path: '/founder-message'
+      fullPath: '/founder-message'
+      preLoaderRoute: typeof SiteFounderMessageRouteImport
+      parentRoute: typeof SiteRoute
+    }
+    '/_site/gallery': {
+      id: '/_site/gallery'
+      path: '/gallery'
+      fullPath: '/gallery'
+      preLoaderRoute: typeof SiteGalleryRouteImport
+      parentRoute: typeof SiteRoute
+    }
+    '/_site/health-counselling': {
+      id: '/_site/health-counselling'
+      path: '/health-counselling'
+      fullPath: '/health-counselling'
+      preLoaderRoute: typeof SiteHealthCounsellingRouteImport
+      parentRoute: typeof SiteRoute
+    }
+    '/_site/history': {
+      id: '/_site/history'
+      path: '/history'
+      fullPath: '/history'
+      preLoaderRoute: typeof SiteHistoryRouteImport
+      parentRoute: typeof SiteRoute
+    }
+    '/_site/hostel': {
+      id: '/_site/hostel'
+      path: '/hostel'
+      fullPath: '/hostel'
+      preLoaderRoute: typeof SiteHostelRouteImport
+      parentRoute: typeof SiteRoute
+    }
+    '/_site/houses': {
+      id: '/_site/houses'
+      path: '/houses'
+      fullPath: '/houses'
+      preLoaderRoute: typeof SiteHousesRouteImport
+      parentRoute: typeof SiteRoute
+    }
+    '/_site/infrastructure': {
+      id: '/_site/infrastructure'
+      path: '/infrastructure'
+      fullPath: '/infrastructure'
+      preLoaderRoute: typeof SiteInfrastructureRouteImport
+      parentRoute: typeof SiteRoute
+    }
+    '/_site/labs': {
+      id: '/_site/labs'
+      path: '/labs'
+      fullPath: '/labs'
+      preLoaderRoute: typeof SiteLabsRouteImport
+      parentRoute: typeof SiteRoute
+    }
+    '/_site/leadership': {
+      id: '/_site/leadership'
+      path: '/leadership'
+      fullPath: '/leadership'
+      preLoaderRoute: typeof SiteLeadershipRouteImport
+      parentRoute: typeof SiteRoute
+    }
+    '/_site/library': {
+      id: '/_site/library'
+      path: '/library'
+      fullPath: '/library'
+      preLoaderRoute: typeof SiteLibraryRouteImport
+      parentRoute: typeof SiteRoute
+    }
+    '/_site/mandatory-disclosure': {
+      id: '/_site/mandatory-disclosure'
+      path: '/mandatory-disclosure'
+      fullPath: '/mandatory-disclosure'
+      preLoaderRoute: typeof SiteMandatoryDisclosureRouteImport
+      parentRoute: typeof SiteRoute
+    }
+    '/_site/news': {
+      id: '/_site/news'
+      path: '/news'
+      fullPath: '/news'
+      preLoaderRoute: typeof SiteNewsRouteImport
+      parentRoute: typeof SiteRoute
+    }
+    '/_site/policies': {
+      id: '/_site/policies'
+      path: '/policies'
+      fullPath: '/policies'
+      preLoaderRoute: typeof SitePoliciesRouteImport
+      parentRoute: typeof SiteRoute
+    }
+    '/_site/principal-message': {
+      id: '/_site/principal-message'
+      path: '/principal-message'
+      fullPath: '/principal-message'
+      preLoaderRoute: typeof SitePrincipalMessageRouteImport
+      parentRoute: typeof SiteRoute
+    }
+    '/_site/privacy': {
+      id: '/_site/privacy'
+      path: '/privacy'
+      fullPath: '/privacy'
+      preLoaderRoute: typeof SitePrivacyRouteImport
+      parentRoute: typeof SiteRoute
+    }
+    '/_site/public-disclosure': {
+      id: '/_site/public-disclosure'
+      path: '/public-disclosure'
+      fullPath: '/public-disclosure'
+      preLoaderRoute: typeof SitePublicDisclosureRouteImport
+      parentRoute: typeof SiteRoute
+    }
+    '/_site/sports': {
+      id: '/_site/sports'
+      path: '/sports'
+      fullPath: '/sports'
+      preLoaderRoute: typeof SiteSportsRouteImport
+      parentRoute: typeof SiteRoute
+    }
+    '/_site/student-safety': {
+      id: '/_site/student-safety'
+      path: '/student-safety'
+      fullPath: '/student-safety'
+      preLoaderRoute: typeof SiteStudentSafetyRouteImport
+      parentRoute: typeof SiteRoute
+    }
+    '/_site/terms': {
+      id: '/_site/terms'
+      path: '/terms'
+      fullPath: '/terms'
+      preLoaderRoute: typeof SiteTermsRouteImport
+      parentRoute: typeof SiteRoute
+    }
+    '/_site/toppers': {
+      id: '/_site/toppers'
+      path: '/toppers'
+      fullPath: '/toppers'
+      preLoaderRoute: typeof SiteToppersRouteImport
+      parentRoute: typeof SiteRoute
+    }
+    '/_site/transport': {
+      id: '/_site/transport'
+      path: '/transport'
+      fullPath: '/transport'
+      preLoaderRoute: typeof SiteTransportRouteImport
+      parentRoute: typeof SiteRoute
+    }
+    '/_site/video-gallery': {
+      id: '/_site/video-gallery'
+      path: '/video-gallery'
+      fullPath: '/video-gallery'
+      preLoaderRoute: typeof SiteVideoGalleryRouteImport
+      parentRoute: typeof SiteRoute
+    }
+    '/_site/virtual-tour': {
+      id: '/_site/virtual-tour'
+      path: '/virtual-tour'
+      fullPath: '/virtual-tour'
+      preLoaderRoute: typeof SiteVirtualTourRouteImport
+      parentRoute: typeof SiteRoute
+    }
+    '/_site/vision-mission': {
+      id: '/_site/vision-mission'
+      path: '/vision-mission'
+      fullPath: '/vision-mission'
+      preLoaderRoute: typeof SiteVisionMissionRouteImport
+      parentRoute: typeof SiteRoute
+    }
+    '/_app/allocations/timetable': {
+      id: '/_app/allocations/timetable'
+      path: '/timetable'
+      fullPath: '/allocations/timetable'
+      preLoaderRoute: typeof AppAllocationsTimetableRouteImport
+      parentRoute: typeof AppAllocationsRoute
     }
     '/_app/dashboard/': {
       id: '/_app/dashboard/'
@@ -1387,32 +1394,81 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AppDashboardIndexRouteImport
       parentRoute: typeof AppRoute
     }
-    '/_site/policies/$policy': {
-      id: '/_site/policies/$policy'
-      path: '/$policy'
-      fullPath: '/policies/$policy'
-      preLoaderRoute: typeof SitePoliciesPolicyRouteImport
-      parentRoute: typeof SitePoliciesRoute
+    '/_app/dashboard/$role': {
+      id: '/_app/dashboard/$role'
+      path: '/dashboard/$role'
+      fullPath: '/dashboard/$role'
+      preLoaderRoute: typeof AppDashboardRoleRouteImport
+      parentRoute: typeof AppRoute
     }
-    '/_site/admissions/process': {
-      id: '/_site/admissions/process'
-      path: '/process'
-      fullPath: '/admissions/process'
-      preLoaderRoute: typeof SiteAdmissionsProcessRouteImport
-      parentRoute: typeof SiteAdmissionsRoute
+    '/_app/employees/new': {
+      id: '/_app/employees/new'
+      path: '/new'
+      fullPath: '/employees/new'
+      preLoaderRoute: typeof AppEmployeesNewRouteImport
+      parentRoute: typeof AppEmployeesRoute
     }
-    '/_site/admissions/fee-structure': {
-      id: '/_site/admissions/fee-structure'
-      path: '/fee-structure'
-      fullPath: '/admissions/fee-structure'
-      preLoaderRoute: typeof SiteAdmissionsFeeStructureRouteImport
-      parentRoute: typeof SiteAdmissionsRoute
+    '/_app/master/$category': {
+      id: '/_app/master/$category'
+      path: '/$category'
+      fullPath: '/master/$category'
+      preLoaderRoute: typeof AppMasterCategoryRouteImport
+      parentRoute: typeof AppMasterRoute
     }
-    '/_site/admissions/faq': {
-      id: '/_site/admissions/faq'
-      path: '/faq'
-      fullPath: '/admissions/faq'
-      preLoaderRoute: typeof SiteAdmissionsFaqRouteImport
+    '/_app/module/$slug': {
+      id: '/_app/module/$slug'
+      path: '/module/$slug'
+      fullPath: '/module/$slug'
+      preLoaderRoute: typeof AppModuleSlugRouteImport
+      parentRoute: typeof AppRoute
+    }
+    '/_app/parents/$id': {
+      id: '/_app/parents/$id'
+      path: '/$id'
+      fullPath: '/parents/$id'
+      preLoaderRoute: typeof AppParentsIdRouteImport
+      parentRoute: typeof AppParentsRoute
+    }
+    '/_app/students/$id': {
+      id: '/_app/students/$id'
+      path: '/$id'
+      fullPath: '/students/$id'
+      preLoaderRoute: typeof AppStudentsIdRouteImport
+      parentRoute: typeof AppStudentsRoute
+    }
+    '/_app/students/new': {
+      id: '/_app/students/new'
+      path: '/new'
+      fullPath: '/students/new'
+      preLoaderRoute: typeof AppStudentsNewRouteImport
+      parentRoute: typeof AppStudentsRoute
+    }
+    '/_app/teachers/$id': {
+      id: '/_app/teachers/$id'
+      path: '/$id'
+      fullPath: '/teachers/$id'
+      preLoaderRoute: typeof AppTeachersIdRouteImport
+      parentRoute: typeof AppTeachersRoute
+    }
+    '/_app/teachers/new': {
+      id: '/_app/teachers/new'
+      path: '/new'
+      fullPath: '/teachers/new'
+      preLoaderRoute: typeof AppTeachersNewRouteImport
+      parentRoute: typeof AppTeachersRoute
+    }
+    '/_site/academics/$stage': {
+      id: '/_site/academics/$stage'
+      path: '/$stage'
+      fullPath: '/academics/$stage'
+      preLoaderRoute: typeof SiteAcademicsStageRouteImport
+      parentRoute: typeof SiteAcademicsRoute
+    }
+    '/_site/admissions/apply': {
+      id: '/_site/admissions/apply'
+      path: '/apply'
+      fullPath: '/admissions/apply'
+      preLoaderRoute: typeof SiteAdmissionsApplyRouteImport
       parentRoute: typeof SiteAdmissionsRoute
     }
     '/_site/admissions/eligibility': {
@@ -1422,102 +1478,46 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SiteAdmissionsEligibilityRouteImport
       parentRoute: typeof SiteAdmissionsRoute
     }
-    '/_site/admissions/apply': {
-      id: '/_site/admissions/apply'
-      path: '/apply'
-      fullPath: '/admissions/apply'
-      preLoaderRoute: typeof SiteAdmissionsApplyRouteImport
+    '/_site/admissions/faq': {
+      id: '/_site/admissions/faq'
+      path: '/faq'
+      fullPath: '/admissions/faq'
+      preLoaderRoute: typeof SiteAdmissionsFaqRouteImport
       parentRoute: typeof SiteAdmissionsRoute
     }
-    '/_site/academics/$stage': {
-      id: '/_site/academics/$stage'
-      path: '/$stage'
-      fullPath: '/academics/$stage'
-      preLoaderRoute: typeof SiteAcademicsStageRouteImport
-      parentRoute: typeof SiteAcademicsRoute
+    '/_site/admissions/fee-structure': {
+      id: '/_site/admissions/fee-structure'
+      path: '/fee-structure'
+      fullPath: '/admissions/fee-structure'
+      preLoaderRoute: typeof SiteAdmissionsFeeStructureRouteImport
+      parentRoute: typeof SiteAdmissionsRoute
     }
-    '/_app/teachers/new': {
-      id: '/_app/teachers/new'
-      path: '/new'
-      fullPath: '/teachers/new'
-      preLoaderRoute: typeof AppTeachersNewRouteImport
-      parentRoute: typeof AppTeachersRoute
+    '/_site/admissions/process': {
+      id: '/_site/admissions/process'
+      path: '/process'
+      fullPath: '/admissions/process'
+      preLoaderRoute: typeof SiteAdmissionsProcessRouteImport
+      parentRoute: typeof SiteAdmissionsRoute
     }
-    '/_app/teachers/$id': {
-      id: '/_app/teachers/$id'
-      path: '/$id'
-      fullPath: '/teachers/$id'
-      preLoaderRoute: typeof AppTeachersIdRouteImport
-      parentRoute: typeof AppTeachersRoute
-    }
-    '/_app/students/new': {
-      id: '/_app/students/new'
-      path: '/new'
-      fullPath: '/students/new'
-      preLoaderRoute: typeof AppStudentsNewRouteImport
-      parentRoute: typeof AppStudentsRoute
-    }
-    '/_app/students/$id': {
-      id: '/_app/students/$id'
-      path: '/$id'
-      fullPath: '/students/$id'
-      preLoaderRoute: typeof AppStudentsIdRouteImport
-      parentRoute: typeof AppStudentsRoute
-    }
-    '/_app/parents/$id': {
-      id: '/_app/parents/$id'
-      path: '/$id'
-      fullPath: '/parents/$id'
-      preLoaderRoute: typeof AppParentsIdRouteImport
-      parentRoute: typeof AppParentsRoute
-    }
-    '/_app/module/$slug': {
-      id: '/_app/module/$slug'
-      path: '/module/$slug'
-      fullPath: '/module/$slug'
-      preLoaderRoute: typeof AppModuleSlugRouteImport
-      parentRoute: typeof AppRoute
-    }
-    '/_app/master/$category': {
-      id: '/_app/master/$category'
-      path: '/$category'
-      fullPath: '/master/$category'
-      preLoaderRoute: typeof AppMasterCategoryRouteImport
-      parentRoute: typeof AppMasterRoute
-    }
-    '/_app/employees/new': {
-      id: '/_app/employees/new'
-      path: '/new'
-      fullPath: '/employees/new'
-      preLoaderRoute: typeof AppEmployeesNewRouteImport
-      parentRoute: typeof AppEmployeesRoute
-    }
-    '/_app/dashboard/$role': {
-      id: '/_app/dashboard/$role'
-      path: '/dashboard/$role'
-      fullPath: '/dashboard/$role'
-      preLoaderRoute: typeof AppDashboardRoleRouteImport
-      parentRoute: typeof AppRoute
-    }
-    '/_app/allocations/timetable': {
-      id: '/_app/allocations/timetable'
-      path: '/timetable'
-      fullPath: '/allocations/timetable'
-      preLoaderRoute: typeof AppAllocationsTimetableRouteImport
-      parentRoute: typeof AppAllocationsRoute
-    }
-    '/_app/allocations/timetable/teachers': {
-      id: '/_app/allocations/timetable/teachers'
-      path: '/teachers'
-      fullPath: '/allocations/timetable/teachers'
-      preLoaderRoute: typeof AppAllocationsTimetableTeachersRouteImport
-      parentRoute: typeof AppAllocationsTimetableRoute
+    '/_site/policies/$policy': {
+      id: '/_site/policies/$policy'
+      path: '/$policy'
+      fullPath: '/policies/$policy'
+      preLoaderRoute: typeof SitePoliciesPolicyRouteImport
+      parentRoute: typeof SitePoliciesRoute
     }
     '/_app/allocations/timetable/classes': {
       id: '/_app/allocations/timetable/classes'
       path: '/classes'
       fullPath: '/allocations/timetable/classes'
       preLoaderRoute: typeof AppAllocationsTimetableClassesRouteImport
+      parentRoute: typeof AppAllocationsTimetableRoute
+    }
+    '/_app/allocations/timetable/teachers': {
+      id: '/_app/allocations/timetable/teachers'
+      path: '/teachers'
+      fullPath: '/allocations/timetable/teachers'
+      preLoaderRoute: typeof AppAllocationsTimetableTeachersRouteImport
       parentRoute: typeof AppAllocationsTimetableRoute
     }
     '/_app/fees/student/$id/admission': {
