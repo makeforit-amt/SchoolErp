@@ -60,18 +60,27 @@ export type TenantConfig = {
   };
 };
 
-// The default tenant is the existing school config, upgraded with branding + board.
+// The default tenant is the existing school config, upgraded with branding.
+//
+// `...schoolConfig` is spread FIRST so the tenant-specific keys below win. It
+// used to be spread last, which silently overwrote the explicit `board` — the
+// app therefore ran the CBSE preset while the code appeared to say
+// "State Board". `board` now comes from schoolConfig (CBSE), matching
+// schoolConfig.affiliation ("Affiliated to CBSE"). Set it explicitly below if a
+// tenant's board ever differs from its schoolConfig.
 export const DEFAULT_TENANT: TenantConfig = {
+  ...schoolConfig,
   id: "tenant-default",
   slug: "vidyalaya",
-  board: "State Board",
+  // Matches schoolConfig.affiliation ("Affiliated to CBSE"). Drives the
+  // grading/exam/compliance preset via getBoardPreset() — see config/boards.ts.
+  board: "CBSE",
   udiseCode: "33XXXXXXXXX",
   emisSchoolCode: "EMIS-VPS-0001",
   branding: {
     primaryColor: "oklch(0.42 0.14 262)", // matches the shipped --primary
     faviconUrl: "/favicon.ico",
   },
-  ...schoolConfig,
 };
 
 // A second demo tenant — proves the white-label works. Different name, board,

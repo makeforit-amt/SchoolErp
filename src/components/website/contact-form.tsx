@@ -20,8 +20,12 @@ export function ContactForm() {
 
   async function onSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
-    const fd = new FormData(e.currentTarget);
-    const data = Object.fromEntries(fd) as Record<string, string>;
+    // Capture the form node synchronously. React clears `currentTarget` once
+    // the handler yields, so reading it after the await below threw
+    // "Cannot read properties of null (reading 'reset')" on every successful
+    // submit — the toast never fired and the fields never cleared.
+    const formEl = e.currentTarget;
+    const data = Object.fromEntries(new FormData(formEl)) as Record<string, string>;
     const res = schema.safeParse(data);
     if (!res.success) {
       const errs: Record<string, string> = {};
@@ -31,10 +35,13 @@ export function ContactForm() {
     }
     setErrors({});
     setPending(true);
-    await new Promise((r) => setTimeout(r, 800));
-    setPending(false);
-    e.currentTarget.reset();
-    toast.success("Thank you — we'll be in touch shortly.");
+    try {
+      await new Promise((r) => setTimeout(r, 800));
+      formEl.reset();
+      toast.success("Thank you — we'll be in touch shortly.");
+    } finally {
+      setPending(false);
+    }
   }
 
   return (

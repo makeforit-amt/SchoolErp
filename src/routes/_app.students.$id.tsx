@@ -12,23 +12,30 @@ import {
   Wallet,
   UserCheck,
 } from "lucide-react";
-import { students, feeInvoices } from "@/lib/mock-data";
-import { parentsForStudent } from "@/lib/erp-data";
+// Read through the store, NOT the frozen seed modules. The seed arrays never
+// receive records created at runtime, so loading a just-created student from
+// them threw notFound() the instant you navigated to it.
+import { studentRepo, feeRepo, parentRepo } from "@/lib/erp-store";
 
 import type { Parent } from "@/lib/erp-data";
 import type { Student, FeeInvoice } from "@/lib/mock-data";
 
 export const Route = createFileRoute("/_app/students/$id")({
+  // `loader` MUST be declared before `head`. `head` is contextually typed with
+  // `loaderData`, so if it appears first TypeScript resolves the loader generic
+  // to its `undefined` default and `Route.useLoaderData()` becomes `undefined`.
+  loader: ({ params }): { student: Student; invoices: FeeInvoice[]; guardians: Parent[] } => {
+    const student = studentRepo.find(params.id);
+    if (!student) throw notFound();
+    return {
+      student,
+      invoices: feeRepo.invoicesForStudent(student.id),
+      guardians: parentRepo.forStudent(student.id),
+    };
+  },
   head: ({ params }) => ({
     meta: [{ title: `Student ${params.id} — AVT NOVA` }, { name: "robots", content: "noindex" }],
   }),
-  loader: ({ params }): { student: Student; invoices: FeeInvoice[]; guardians: Parent[] } => {
-    const student = students.find((s) => s.id === params.id);
-    if (!student) throw notFound();
-    const invoices = feeInvoices.filter((f) => f.studentId === student.id);
-    const guardians = parentsForStudent(student.id);
-    return { student, invoices, guardians };
-  },
   notFoundComponent: () => <div className="p-6 text-sm text-muted-foreground">Student not found.</div>,
   component: StudentDetail,
 });

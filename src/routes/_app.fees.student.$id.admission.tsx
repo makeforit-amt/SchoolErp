@@ -12,12 +12,14 @@ import { ArrowLeft, Printer, Mail, MessageSquare, Receipt } from "lucide-react";
 import { studentRepo, feeRepo } from "@/lib/erp-store";
 
 export const Route = createFileRoute("/_app/fees/student/$id/admission")({
-  head: ({ params }) => ({ meta: [{ title: `Collect Fee ${params.id} — AVT NOVA` }, { name: "robots", content: "noindex" }] }),
+  // `loader` MUST be declared before `head` — see the note in
+  // _app.students.$id.tsx.
   loader: ({ params }) => {
     const student = studentRepo.find(params.id);
     if (!student) throw notFound();
     return { studentId: params.id };
   },
+  head: ({ params }) => ({ meta: [{ title: `Collect Fee ${params.id} — AVT NOVA` }, { name: "robots", content: "noindex" }] }),
   component: StudentFeePage,
 });
 

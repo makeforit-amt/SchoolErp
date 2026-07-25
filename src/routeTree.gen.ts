@@ -67,24 +67,35 @@ import { Route as SiteTransportRouteImport } from './routes/_site.transport'
 import { Route as SiteVideoGalleryRouteImport } from './routes/_site.video-gallery'
 import { Route as SiteVirtualTourRouteImport } from './routes/_site.virtual-tour'
 import { Route as SiteVisionMissionRouteImport } from './routes/_site.vision-mission'
+import { Route as AppAllocationsIndexRouteImport } from './routes/_app.allocations.index'
 import { Route as AppAllocationsTimetableRouteImport } from './routes/_app.allocations.timetable'
 import { Route as AppDashboardIndexRouteImport } from './routes/_app.dashboard.index'
 import { Route as AppDashboardRoleRouteImport } from './routes/_app.dashboard.$role'
+import { Route as AppEmployeesIndexRouteImport } from './routes/_app.employees.index'
 import { Route as AppEmployeesNewRouteImport } from './routes/_app.employees.new'
+import { Route as AppFeesIndexRouteImport } from './routes/_app.fees.index'
+import { Route as AppMasterIndexRouteImport } from './routes/_app.master.index'
 import { Route as AppMasterCategoryRouteImport } from './routes/_app.master.$category'
 import { Route as AppModuleSlugRouteImport } from './routes/_app.module.$slug'
+import { Route as AppParentsIndexRouteImport } from './routes/_app.parents.index'
 import { Route as AppParentsIdRouteImport } from './routes/_app.parents.$id'
+import { Route as AppStudentsIndexRouteImport } from './routes/_app.students.index'
 import { Route as AppStudentsIdRouteImport } from './routes/_app.students.$id'
 import { Route as AppStudentsNewRouteImport } from './routes/_app.students.new'
+import { Route as AppTeachersIndexRouteImport } from './routes/_app.teachers.index'
 import { Route as AppTeachersIdRouteImport } from './routes/_app.teachers.$id'
 import { Route as AppTeachersNewRouteImport } from './routes/_app.teachers.new'
+import { Route as SiteAcademicsIndexRouteImport } from './routes/_site.academics.index'
 import { Route as SiteAcademicsStageRouteImport } from './routes/_site.academics.$stage'
+import { Route as SiteAdmissionsIndexRouteImport } from './routes/_site.admissions.index'
 import { Route as SiteAdmissionsApplyRouteImport } from './routes/_site.admissions.apply'
 import { Route as SiteAdmissionsEligibilityRouteImport } from './routes/_site.admissions.eligibility'
 import { Route as SiteAdmissionsFaqRouteImport } from './routes/_site.admissions.faq'
 import { Route as SiteAdmissionsFeeStructureRouteImport } from './routes/_site.admissions.fee-structure'
 import { Route as SiteAdmissionsProcessRouteImport } from './routes/_site.admissions.process'
+import { Route as SitePoliciesIndexRouteImport } from './routes/_site.policies.index'
 import { Route as SitePoliciesPolicyRouteImport } from './routes/_site.policies.$policy'
+import { Route as AppAllocationsTimetableIndexRouteImport } from './routes/_app.allocations.timetable.index'
 import { Route as AppAllocationsTimetableClassesRouteImport } from './routes/_app.allocations.timetable.classes'
 import { Route as AppAllocationsTimetableTeachersRouteImport } from './routes/_app.allocations.timetable.teachers'
 import { Route as AppFeesStudentIdAdmissionRouteImport } from './routes/_app.fees.student.$id.admission'
@@ -377,6 +388,11 @@ const SiteVisionMissionRoute = SiteVisionMissionRouteImport.update({
   path: '/vision-mission',
   getParentRoute: () => SiteRoute,
 } as any)
+const AppAllocationsIndexRoute = AppAllocationsIndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => AppAllocationsRoute,
+} as any)
 const AppAllocationsTimetableRoute = AppAllocationsTimetableRouteImport.update({
   id: '/timetable',
   path: '/timetable',
@@ -392,10 +408,25 @@ const AppDashboardRoleRoute = AppDashboardRoleRouteImport.update({
   path: '/dashboard/$role',
   getParentRoute: () => AppRoute,
 } as any)
+const AppEmployeesIndexRoute = AppEmployeesIndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => AppEmployeesRoute,
+} as any)
 const AppEmployeesNewRoute = AppEmployeesNewRouteImport.update({
   id: '/new',
   path: '/new',
   getParentRoute: () => AppEmployeesRoute,
+} as any)
+const AppFeesIndexRoute = AppFeesIndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => AppFeesRoute,
+} as any)
+const AppMasterIndexRoute = AppMasterIndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => AppMasterRoute,
 } as any)
 const AppMasterCategoryRoute = AppMasterCategoryRouteImport.update({
   id: '/$category',
@@ -407,10 +438,20 @@ const AppModuleSlugRoute = AppModuleSlugRouteImport.update({
   path: '/module/$slug',
   getParentRoute: () => AppRoute,
 } as any)
+const AppParentsIndexRoute = AppParentsIndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => AppParentsRoute,
+} as any)
 const AppParentsIdRoute = AppParentsIdRouteImport.update({
   id: '/$id',
   path: '/$id',
   getParentRoute: () => AppParentsRoute,
+} as any)
+const AppStudentsIndexRoute = AppStudentsIndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => AppStudentsRoute,
 } as any)
 const AppStudentsIdRoute = AppStudentsIdRouteImport.update({
   id: '/$id',
@@ -422,6 +463,11 @@ const AppStudentsNewRoute = AppStudentsNewRouteImport.update({
   path: '/new',
   getParentRoute: () => AppStudentsRoute,
 } as any)
+const AppTeachersIndexRoute = AppTeachersIndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => AppTeachersRoute,
+} as any)
 const AppTeachersIdRoute = AppTeachersIdRouteImport.update({
   id: '/$id',
   path: '/$id',
@@ -432,10 +478,20 @@ const AppTeachersNewRoute = AppTeachersNewRouteImport.update({
   path: '/new',
   getParentRoute: () => AppTeachersRoute,
 } as any)
+const SiteAcademicsIndexRoute = SiteAcademicsIndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => SiteAcademicsRoute,
+} as any)
 const SiteAcademicsStageRoute = SiteAcademicsStageRouteImport.update({
   id: '/$stage',
   path: '/$stage',
   getParentRoute: () => SiteAcademicsRoute,
+} as any)
+const SiteAdmissionsIndexRoute = SiteAdmissionsIndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => SiteAdmissionsRoute,
 } as any)
 const SiteAdmissionsApplyRoute = SiteAdmissionsApplyRouteImport.update({
   id: '/apply',
@@ -464,11 +520,22 @@ const SiteAdmissionsProcessRoute = SiteAdmissionsProcessRouteImport.update({
   path: '/process',
   getParentRoute: () => SiteAdmissionsRoute,
 } as any)
+const SitePoliciesIndexRoute = SitePoliciesIndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => SitePoliciesRoute,
+} as any)
 const SitePoliciesPolicyRoute = SitePoliciesPolicyRouteImport.update({
   id: '/$policy',
   path: '/$policy',
   getParentRoute: () => SitePoliciesRoute,
 } as any)
+const AppAllocationsTimetableIndexRoute =
+  AppAllocationsTimetableIndexRouteImport.update({
+    id: '/',
+    path: '/',
+    getParentRoute: () => AppAllocationsTimetableRoute,
+  } as any)
 const AppAllocationsTimetableClassesRoute =
   AppAllocationsTimetableClassesRouteImport.update({
     id: '/classes',
@@ -561,31 +628,33 @@ export interface FileRoutesByFullPath {
   '/admissions/fee-structure': typeof SiteAdmissionsFeeStructureRoute
   '/admissions/process': typeof SiteAdmissionsProcessRoute
   '/policies/$policy': typeof SitePoliciesPolicyRoute
+  '/allocations/': typeof AppAllocationsIndexRoute
   '/dashboard/': typeof AppDashboardIndexRoute
+  '/employees/': typeof AppEmployeesIndexRoute
+  '/fees/': typeof AppFeesIndexRoute
+  '/master/': typeof AppMasterIndexRoute
+  '/parents/': typeof AppParentsIndexRoute
+  '/students/': typeof AppStudentsIndexRoute
+  '/teachers/': typeof AppTeachersIndexRoute
+  '/academics/': typeof SiteAcademicsIndexRoute
+  '/admissions/': typeof SiteAdmissionsIndexRoute
+  '/policies/': typeof SitePoliciesIndexRoute
   '/allocations/timetable/classes': typeof AppAllocationsTimetableClassesRoute
   '/allocations/timetable/teachers': typeof AppAllocationsTimetableTeachersRoute
+  '/allocations/timetable/': typeof AppAllocationsTimetableIndexRoute
   '/fees/student/$id/admission': typeof AppFeesStudentIdAdmissionRoute
 }
 export interface FileRoutesByTo {
   '/': typeof SiteIndexRoute
-  '/allocations': typeof AppAllocationsRouteWithChildren
   '/attendance': typeof AppAttendanceRoute
-  '/employees': typeof AppEmployeesRouteWithChildren
-  '/fees': typeof AppFeesRouteWithChildren
-  '/master': typeof AppMasterRouteWithChildren
-  '/parents': typeof AppParentsRouteWithChildren
   '/ptm': typeof AppPtmRoute
   '/reports': typeof AppReportsRoute
-  '/students': typeof AppStudentsRouteWithChildren
-  '/teachers': typeof AppTeachersRouteWithChildren
   '/forgot-password': typeof AuthForgotPasswordRoute
   '/login': typeof AuthLoginRoute
   '/reset-password': typeof AuthResetPasswordRoute
   '/verify-otp': typeof AuthVerifyOtpRoute
   '/about': typeof SiteAboutRoute
-  '/academics': typeof SiteAcademicsRouteWithChildren
   '/achievements': typeof SiteAchievementsRoute
-  '/admissions': typeof SiteAdmissionsRouteWithChildren
   '/alumni': typeof SiteAlumniRoute
   '/campus-life': typeof SiteCampusLifeRoute
   '/careers': typeof SiteCareersRoute
@@ -610,7 +679,6 @@ export interface FileRoutesByTo {
   '/library': typeof SiteLibraryRoute
   '/mandatory-disclosure': typeof SiteMandatoryDisclosureRoute
   '/news': typeof SiteNewsRoute
-  '/policies': typeof SitePoliciesRouteWithChildren
   '/principal-message': typeof SitePrincipalMessageRoute
   '/privacy': typeof SitePrivacyRoute
   '/public-disclosure': typeof SitePublicDisclosureRoute
@@ -622,7 +690,6 @@ export interface FileRoutesByTo {
   '/video-gallery': typeof SiteVideoGalleryRoute
   '/virtual-tour': typeof SiteVirtualTourRoute
   '/vision-mission': typeof SiteVisionMissionRoute
-  '/allocations/timetable': typeof AppAllocationsTimetableRouteWithChildren
   '/dashboard/$role': typeof AppDashboardRoleRoute
   '/employees/new': typeof AppEmployeesNewRoute
   '/master/$category': typeof AppMasterCategoryRoute
@@ -639,9 +706,20 @@ export interface FileRoutesByTo {
   '/admissions/fee-structure': typeof SiteAdmissionsFeeStructureRoute
   '/admissions/process': typeof SiteAdmissionsProcessRoute
   '/policies/$policy': typeof SitePoliciesPolicyRoute
+  '/allocations': typeof AppAllocationsIndexRoute
   '/dashboard': typeof AppDashboardIndexRoute
+  '/employees': typeof AppEmployeesIndexRoute
+  '/fees': typeof AppFeesIndexRoute
+  '/master': typeof AppMasterIndexRoute
+  '/parents': typeof AppParentsIndexRoute
+  '/students': typeof AppStudentsIndexRoute
+  '/teachers': typeof AppTeachersIndexRoute
+  '/academics': typeof SiteAcademicsIndexRoute
+  '/admissions': typeof SiteAdmissionsIndexRoute
+  '/policies': typeof SitePoliciesIndexRoute
   '/allocations/timetable/classes': typeof AppAllocationsTimetableClassesRoute
   '/allocations/timetable/teachers': typeof AppAllocationsTimetableTeachersRoute
+  '/allocations/timetable': typeof AppAllocationsTimetableIndexRoute
   '/fees/student/$id/admission': typeof AppFeesStudentIdAdmissionRoute
 }
 export interface FileRoutesById {
@@ -721,9 +799,20 @@ export interface FileRoutesById {
   '/_site/admissions/fee-structure': typeof SiteAdmissionsFeeStructureRoute
   '/_site/admissions/process': typeof SiteAdmissionsProcessRoute
   '/_site/policies/$policy': typeof SitePoliciesPolicyRoute
+  '/_app/allocations/': typeof AppAllocationsIndexRoute
   '/_app/dashboard/': typeof AppDashboardIndexRoute
+  '/_app/employees/': typeof AppEmployeesIndexRoute
+  '/_app/fees/': typeof AppFeesIndexRoute
+  '/_app/master/': typeof AppMasterIndexRoute
+  '/_app/parents/': typeof AppParentsIndexRoute
+  '/_app/students/': typeof AppStudentsIndexRoute
+  '/_app/teachers/': typeof AppTeachersIndexRoute
+  '/_site/academics/': typeof SiteAcademicsIndexRoute
+  '/_site/admissions/': typeof SiteAdmissionsIndexRoute
+  '/_site/policies/': typeof SitePoliciesIndexRoute
   '/_app/allocations/timetable/classes': typeof AppAllocationsTimetableClassesRoute
   '/_app/allocations/timetable/teachers': typeof AppAllocationsTimetableTeachersRoute
+  '/_app/allocations/timetable/': typeof AppAllocationsTimetableIndexRoute
   '/_app/fees/student/$id/admission': typeof AppFeesStudentIdAdmissionRoute
 }
 export interface FileRouteTypes {
@@ -801,31 +890,33 @@ export interface FileRouteTypes {
     | '/admissions/fee-structure'
     | '/admissions/process'
     | '/policies/$policy'
+    | '/allocations/'
     | '/dashboard/'
+    | '/employees/'
+    | '/fees/'
+    | '/master/'
+    | '/parents/'
+    | '/students/'
+    | '/teachers/'
+    | '/academics/'
+    | '/admissions/'
+    | '/policies/'
     | '/allocations/timetable/classes'
     | '/allocations/timetable/teachers'
+    | '/allocations/timetable/'
     | '/fees/student/$id/admission'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
-    | '/allocations'
     | '/attendance'
-    | '/employees'
-    | '/fees'
-    | '/master'
-    | '/parents'
     | '/ptm'
     | '/reports'
-    | '/students'
-    | '/teachers'
     | '/forgot-password'
     | '/login'
     | '/reset-password'
     | '/verify-otp'
     | '/about'
-    | '/academics'
     | '/achievements'
-    | '/admissions'
     | '/alumni'
     | '/campus-life'
     | '/careers'
@@ -850,7 +941,6 @@ export interface FileRouteTypes {
     | '/library'
     | '/mandatory-disclosure'
     | '/news'
-    | '/policies'
     | '/principal-message'
     | '/privacy'
     | '/public-disclosure'
@@ -862,7 +952,6 @@ export interface FileRouteTypes {
     | '/video-gallery'
     | '/virtual-tour'
     | '/vision-mission'
-    | '/allocations/timetable'
     | '/dashboard/$role'
     | '/employees/new'
     | '/master/$category'
@@ -879,9 +968,20 @@ export interface FileRouteTypes {
     | '/admissions/fee-structure'
     | '/admissions/process'
     | '/policies/$policy'
+    | '/allocations'
     | '/dashboard'
+    | '/employees'
+    | '/fees'
+    | '/master'
+    | '/parents'
+    | '/students'
+    | '/teachers'
+    | '/academics'
+    | '/admissions'
+    | '/policies'
     | '/allocations/timetable/classes'
     | '/allocations/timetable/teachers'
+    | '/allocations/timetable'
     | '/fees/student/$id/admission'
   id:
     | '__root__'
@@ -960,9 +1060,20 @@ export interface FileRouteTypes {
     | '/_site/admissions/fee-structure'
     | '/_site/admissions/process'
     | '/_site/policies/$policy'
+    | '/_app/allocations/'
     | '/_app/dashboard/'
+    | '/_app/employees/'
+    | '/_app/fees/'
+    | '/_app/master/'
+    | '/_app/parents/'
+    | '/_app/students/'
+    | '/_app/teachers/'
+    | '/_site/academics/'
+    | '/_site/admissions/'
+    | '/_site/policies/'
     | '/_app/allocations/timetable/classes'
     | '/_app/allocations/timetable/teachers'
+    | '/_app/allocations/timetable/'
     | '/_app/fees/student/$id/admission'
   fileRoutesById: FileRoutesById
 }
@@ -1380,6 +1491,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SiteVisionMissionRouteImport
       parentRoute: typeof SiteRoute
     }
+    '/_app/allocations/': {
+      id: '/_app/allocations/'
+      path: '/'
+      fullPath: '/allocations/'
+      preLoaderRoute: typeof AppAllocationsIndexRouteImport
+      parentRoute: typeof AppAllocationsRoute
+    }
     '/_app/allocations/timetable': {
       id: '/_app/allocations/timetable'
       path: '/timetable'
@@ -1401,12 +1519,33 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AppDashboardRoleRouteImport
       parentRoute: typeof AppRoute
     }
+    '/_app/employees/': {
+      id: '/_app/employees/'
+      path: '/'
+      fullPath: '/employees/'
+      preLoaderRoute: typeof AppEmployeesIndexRouteImport
+      parentRoute: typeof AppEmployeesRoute
+    }
     '/_app/employees/new': {
       id: '/_app/employees/new'
       path: '/new'
       fullPath: '/employees/new'
       preLoaderRoute: typeof AppEmployeesNewRouteImport
       parentRoute: typeof AppEmployeesRoute
+    }
+    '/_app/fees/': {
+      id: '/_app/fees/'
+      path: '/'
+      fullPath: '/fees/'
+      preLoaderRoute: typeof AppFeesIndexRouteImport
+      parentRoute: typeof AppFeesRoute
+    }
+    '/_app/master/': {
+      id: '/_app/master/'
+      path: '/'
+      fullPath: '/master/'
+      preLoaderRoute: typeof AppMasterIndexRouteImport
+      parentRoute: typeof AppMasterRoute
     }
     '/_app/master/$category': {
       id: '/_app/master/$category'
@@ -1422,12 +1561,26 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AppModuleSlugRouteImport
       parentRoute: typeof AppRoute
     }
+    '/_app/parents/': {
+      id: '/_app/parents/'
+      path: '/'
+      fullPath: '/parents/'
+      preLoaderRoute: typeof AppParentsIndexRouteImport
+      parentRoute: typeof AppParentsRoute
+    }
     '/_app/parents/$id': {
       id: '/_app/parents/$id'
       path: '/$id'
       fullPath: '/parents/$id'
       preLoaderRoute: typeof AppParentsIdRouteImport
       parentRoute: typeof AppParentsRoute
+    }
+    '/_app/students/': {
+      id: '/_app/students/'
+      path: '/'
+      fullPath: '/students/'
+      preLoaderRoute: typeof AppStudentsIndexRouteImport
+      parentRoute: typeof AppStudentsRoute
     }
     '/_app/students/$id': {
       id: '/_app/students/$id'
@@ -1443,6 +1596,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AppStudentsNewRouteImport
       parentRoute: typeof AppStudentsRoute
     }
+    '/_app/teachers/': {
+      id: '/_app/teachers/'
+      path: '/'
+      fullPath: '/teachers/'
+      preLoaderRoute: typeof AppTeachersIndexRouteImport
+      parentRoute: typeof AppTeachersRoute
+    }
     '/_app/teachers/$id': {
       id: '/_app/teachers/$id'
       path: '/$id'
@@ -1457,12 +1617,26 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AppTeachersNewRouteImport
       parentRoute: typeof AppTeachersRoute
     }
+    '/_site/academics/': {
+      id: '/_site/academics/'
+      path: '/'
+      fullPath: '/academics/'
+      preLoaderRoute: typeof SiteAcademicsIndexRouteImport
+      parentRoute: typeof SiteAcademicsRoute
+    }
     '/_site/academics/$stage': {
       id: '/_site/academics/$stage'
       path: '/$stage'
       fullPath: '/academics/$stage'
       preLoaderRoute: typeof SiteAcademicsStageRouteImport
       parentRoute: typeof SiteAcademicsRoute
+    }
+    '/_site/admissions/': {
+      id: '/_site/admissions/'
+      path: '/'
+      fullPath: '/admissions/'
+      preLoaderRoute: typeof SiteAdmissionsIndexRouteImport
+      parentRoute: typeof SiteAdmissionsRoute
     }
     '/_site/admissions/apply': {
       id: '/_site/admissions/apply'
@@ -1499,12 +1673,26 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SiteAdmissionsProcessRouteImport
       parentRoute: typeof SiteAdmissionsRoute
     }
+    '/_site/policies/': {
+      id: '/_site/policies/'
+      path: '/'
+      fullPath: '/policies/'
+      preLoaderRoute: typeof SitePoliciesIndexRouteImport
+      parentRoute: typeof SitePoliciesRoute
+    }
     '/_site/policies/$policy': {
       id: '/_site/policies/$policy'
       path: '/$policy'
       fullPath: '/policies/$policy'
       preLoaderRoute: typeof SitePoliciesPolicyRouteImport
       parentRoute: typeof SitePoliciesRoute
+    }
+    '/_app/allocations/timetable/': {
+      id: '/_app/allocations/timetable/'
+      path: '/'
+      fullPath: '/allocations/timetable/'
+      preLoaderRoute: typeof AppAllocationsTimetableIndexRouteImport
+      parentRoute: typeof AppAllocationsTimetableRoute
     }
     '/_app/allocations/timetable/classes': {
       id: '/_app/allocations/timetable/classes'
@@ -1533,12 +1721,14 @@ declare module '@tanstack/react-router' {
 interface AppAllocationsTimetableRouteChildren {
   AppAllocationsTimetableClassesRoute: typeof AppAllocationsTimetableClassesRoute
   AppAllocationsTimetableTeachersRoute: typeof AppAllocationsTimetableTeachersRoute
+  AppAllocationsTimetableIndexRoute: typeof AppAllocationsTimetableIndexRoute
 }
 
 const AppAllocationsTimetableRouteChildren: AppAllocationsTimetableRouteChildren =
   {
     AppAllocationsTimetableClassesRoute: AppAllocationsTimetableClassesRoute,
     AppAllocationsTimetableTeachersRoute: AppAllocationsTimetableTeachersRoute,
+    AppAllocationsTimetableIndexRoute: AppAllocationsTimetableIndexRoute,
   }
 
 const AppAllocationsTimetableRouteWithChildren =
@@ -1548,10 +1738,12 @@ const AppAllocationsTimetableRouteWithChildren =
 
 interface AppAllocationsRouteChildren {
   AppAllocationsTimetableRoute: typeof AppAllocationsTimetableRouteWithChildren
+  AppAllocationsIndexRoute: typeof AppAllocationsIndexRoute
 }
 
 const AppAllocationsRouteChildren: AppAllocationsRouteChildren = {
   AppAllocationsTimetableRoute: AppAllocationsTimetableRouteWithChildren,
+  AppAllocationsIndexRoute: AppAllocationsIndexRoute,
 }
 
 const AppAllocationsRouteWithChildren = AppAllocationsRoute._addFileChildren(
@@ -1560,10 +1752,12 @@ const AppAllocationsRouteWithChildren = AppAllocationsRoute._addFileChildren(
 
 interface AppEmployeesRouteChildren {
   AppEmployeesNewRoute: typeof AppEmployeesNewRoute
+  AppEmployeesIndexRoute: typeof AppEmployeesIndexRoute
 }
 
 const AppEmployeesRouteChildren: AppEmployeesRouteChildren = {
   AppEmployeesNewRoute: AppEmployeesNewRoute,
+  AppEmployeesIndexRoute: AppEmployeesIndexRoute,
 }
 
 const AppEmployeesRouteWithChildren = AppEmployeesRoute._addFileChildren(
@@ -1571,10 +1765,12 @@ const AppEmployeesRouteWithChildren = AppEmployeesRoute._addFileChildren(
 )
 
 interface AppFeesRouteChildren {
+  AppFeesIndexRoute: typeof AppFeesIndexRoute
   AppFeesStudentIdAdmissionRoute: typeof AppFeesStudentIdAdmissionRoute
 }
 
 const AppFeesRouteChildren: AppFeesRouteChildren = {
+  AppFeesIndexRoute: AppFeesIndexRoute,
   AppFeesStudentIdAdmissionRoute: AppFeesStudentIdAdmissionRoute,
 }
 
@@ -1583,10 +1779,12 @@ const AppFeesRouteWithChildren =
 
 interface AppMasterRouteChildren {
   AppMasterCategoryRoute: typeof AppMasterCategoryRoute
+  AppMasterIndexRoute: typeof AppMasterIndexRoute
 }
 
 const AppMasterRouteChildren: AppMasterRouteChildren = {
   AppMasterCategoryRoute: AppMasterCategoryRoute,
+  AppMasterIndexRoute: AppMasterIndexRoute,
 }
 
 const AppMasterRouteWithChildren = AppMasterRoute._addFileChildren(
@@ -1595,10 +1793,12 @@ const AppMasterRouteWithChildren = AppMasterRoute._addFileChildren(
 
 interface AppParentsRouteChildren {
   AppParentsIdRoute: typeof AppParentsIdRoute
+  AppParentsIndexRoute: typeof AppParentsIndexRoute
 }
 
 const AppParentsRouteChildren: AppParentsRouteChildren = {
   AppParentsIdRoute: AppParentsIdRoute,
+  AppParentsIndexRoute: AppParentsIndexRoute,
 }
 
 const AppParentsRouteWithChildren = AppParentsRoute._addFileChildren(
@@ -1608,11 +1808,13 @@ const AppParentsRouteWithChildren = AppParentsRoute._addFileChildren(
 interface AppStudentsRouteChildren {
   AppStudentsIdRoute: typeof AppStudentsIdRoute
   AppStudentsNewRoute: typeof AppStudentsNewRoute
+  AppStudentsIndexRoute: typeof AppStudentsIndexRoute
 }
 
 const AppStudentsRouteChildren: AppStudentsRouteChildren = {
   AppStudentsIdRoute: AppStudentsIdRoute,
   AppStudentsNewRoute: AppStudentsNewRoute,
+  AppStudentsIndexRoute: AppStudentsIndexRoute,
 }
 
 const AppStudentsRouteWithChildren = AppStudentsRoute._addFileChildren(
@@ -1622,11 +1824,13 @@ const AppStudentsRouteWithChildren = AppStudentsRoute._addFileChildren(
 interface AppTeachersRouteChildren {
   AppTeachersIdRoute: typeof AppTeachersIdRoute
   AppTeachersNewRoute: typeof AppTeachersNewRoute
+  AppTeachersIndexRoute: typeof AppTeachersIndexRoute
 }
 
 const AppTeachersRouteChildren: AppTeachersRouteChildren = {
   AppTeachersIdRoute: AppTeachersIdRoute,
   AppTeachersNewRoute: AppTeachersNewRoute,
+  AppTeachersIndexRoute: AppTeachersIndexRoute,
 }
 
 const AppTeachersRouteWithChildren = AppTeachersRoute._addFileChildren(
@@ -1685,10 +1889,12 @@ const AuthRouteWithChildren = AuthRoute._addFileChildren(AuthRouteChildren)
 
 interface SiteAcademicsRouteChildren {
   SiteAcademicsStageRoute: typeof SiteAcademicsStageRoute
+  SiteAcademicsIndexRoute: typeof SiteAcademicsIndexRoute
 }
 
 const SiteAcademicsRouteChildren: SiteAcademicsRouteChildren = {
   SiteAcademicsStageRoute: SiteAcademicsStageRoute,
+  SiteAcademicsIndexRoute: SiteAcademicsIndexRoute,
 }
 
 const SiteAcademicsRouteWithChildren = SiteAcademicsRoute._addFileChildren(
@@ -1701,6 +1907,7 @@ interface SiteAdmissionsRouteChildren {
   SiteAdmissionsFaqRoute: typeof SiteAdmissionsFaqRoute
   SiteAdmissionsFeeStructureRoute: typeof SiteAdmissionsFeeStructureRoute
   SiteAdmissionsProcessRoute: typeof SiteAdmissionsProcessRoute
+  SiteAdmissionsIndexRoute: typeof SiteAdmissionsIndexRoute
 }
 
 const SiteAdmissionsRouteChildren: SiteAdmissionsRouteChildren = {
@@ -1709,6 +1916,7 @@ const SiteAdmissionsRouteChildren: SiteAdmissionsRouteChildren = {
   SiteAdmissionsFaqRoute: SiteAdmissionsFaqRoute,
   SiteAdmissionsFeeStructureRoute: SiteAdmissionsFeeStructureRoute,
   SiteAdmissionsProcessRoute: SiteAdmissionsProcessRoute,
+  SiteAdmissionsIndexRoute: SiteAdmissionsIndexRoute,
 }
 
 const SiteAdmissionsRouteWithChildren = SiteAdmissionsRoute._addFileChildren(
@@ -1717,10 +1925,12 @@ const SiteAdmissionsRouteWithChildren = SiteAdmissionsRoute._addFileChildren(
 
 interface SitePoliciesRouteChildren {
   SitePoliciesPolicyRoute: typeof SitePoliciesPolicyRoute
+  SitePoliciesIndexRoute: typeof SitePoliciesIndexRoute
 }
 
 const SitePoliciesRouteChildren: SitePoliciesRouteChildren = {
   SitePoliciesPolicyRoute: SitePoliciesPolicyRoute,
+  SitePoliciesIndexRoute: SitePoliciesIndexRoute,
 }
 
 const SitePoliciesRouteWithChildren = SitePoliciesRoute._addFileChildren(

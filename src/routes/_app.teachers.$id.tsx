@@ -5,13 +5,14 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { ArrowLeft } from "lucide-react";
-import { teachers } from "@/lib/erp-data";
+// Read through the store, not the frozen seed array — see _app.students.$id.tsx.
+import { teacherRepo } from "@/lib/erp-store";
 
 import type { Teacher } from "@/lib/erp-data";
 
 export const Route = createFileRoute("/_app/teachers/$id")({
   loader: ({ params }): { teacher: Teacher } => {
-    const teacher = teachers.find((t) => t.id === params.id);
+    const teacher = teacherRepo.find(params.id);
     if (!teacher) throw notFound();
     return { teacher };
   },

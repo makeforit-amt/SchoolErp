@@ -4,17 +4,17 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { ArrowLeft, MessageSquare, KeyRound } from "lucide-react";
-import { parents } from "@/lib/erp-data";
-import { students } from "@/lib/mock-data";
+// Read through the store, not the frozen seed arrays — see _app.students.$id.tsx.
+import { parentRepo, studentRepo } from "@/lib/erp-store";
 
 import type { Parent } from "@/lib/erp-data";
 import type { Student } from "@/lib/mock-data";
 
 export const Route = createFileRoute("/_app/parents/$id")({
   loader: ({ params }): { parent: Parent; children: Student[] } => {
-    const parent = parents.find((p) => p.id === params.id);
+    const parent = parentRepo.find(params.id);
     if (!parent) throw notFound();
-    const children = students.filter((s) => parent.childrenIds.includes(s.id));
+    const children = studentRepo.findMany(parent.childrenIds);
     return { parent, children };
   },
   notFoundComponent: () => <div className="p-6 text-sm text-muted-foreground">Parent not found.</div>,

@@ -7,9 +7,14 @@
     "dev": "vite dev",
     "build": "vite build",
     "build:dev": "vite build --mode development",
-    "preview": "vite preview",
+    "// preview": "BROKEN UPSTREAM, needs a decision. `vite preview` fails (it resolves dist/server/server.js, but this project's nitro `cloudflare-module` preset emits .output/server/index.mjs). That file exports a Worker fetch handler and does not listen, so `node .output/server/index.mjs` does nothing either. Previewing a production build requires wrangler as a devDependency; the command below assumes it is installed.",
+    "preview": "wrangler dev --config .output/server/wrangler.json",
+    "typecheck": "tsc --noEmit",
     "lint": "eslint .",
-    "format": "prettier --write ."
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "// verify": "Run before pushing — `vite build` exits 0 even with type errors, so typecheck must be its own gate.",
+    "verify": "npm run typecheck && npm run lint && npm run build"
   },
   "dependencies": {
     "@hookform/resolvers": "^5.2.2",

@@ -22,16 +22,19 @@ import {
 } from "lucide-react";
 
 export const Route = createFileRoute("/_app/dashboard/$role")({
+  // `loader` MUST be declared before `head` — see the note in
+  // _app.students.$id.tsx. Ordering it after `head` makes the loader generic
+  // resolve to `undefined` and breaks `Route.useLoaderData()`.
+  loader: ({ params }) => {
+    if (!VALID_ROLES.includes(params.role as DemoRole)) throw notFound();
+    return { role: params.role as DemoRole };
+  },
   head: ({ params }) => ({
     meta: [
       { title: `${labelFor(params.role as DemoRole)} Dashboard — AVT NOVA` },
       { name: "robots", content: "noindex" },
     ],
   }),
-  loader: ({ params }) => {
-    if (!VALID_ROLES.includes(params.role as DemoRole)) throw notFound();
-    return { role: params.role as DemoRole };
-  },
   component: RoleDashboard,
 });
 

@@ -127,8 +127,24 @@ create policy tenant_self_read on tenants
 -- profiles: users see profiles within their tenant.
 create policy profiles_same_tenant on profiles
   for select using (tenant_id = current_tenant_id());
+
+-- profiles: a user may edit their OWN profile, but must not be able to change
+-- their role or move themselves to another tenant.
+--
+-- `using` only decides WHICH ROWS may be targeted; without a `with check` the
+-- post-update row is unconstrained, so any student could run
+--     update profiles set role = 'super_admin' where id = auth.uid();
+-- or repoint tenant_id at another school and read all of its data.
+-- The `with check` below pins both columns to their current values, so role and
+-- tenant changes can only happen server-side via the service role.
 create policy profiles_self_update on profiles
-  for update using (id = auth.uid());
+  for update
+  using (id = auth.uid())
+  with check (
+    id = auth.uid()
+    and role = (select p.role from profiles p where p.id = auth.uid())
+    and tenant_id = (select p.tenant_id from profiles p where p.id = auth.uid())
+  );
 
 -- students: full access scoped to the caller's tenant.
 create policy students_tenant_rw on students
@@ -143,16 +159,47 @@ create policy students_tenant_rw on students
 -- Auto-provision a profile when a new auth user is created.
 -- tenant_id + role are passed in auth metadata at sign-up / invite time.
 -- ---------------------------------------------------------------------------
+-- SECURITY: `raw_user_meta_data` is whatever the CLIENT passed to
+-- supabase.auth.signUp({ options: { data } }). It is attacker-controlled, so it
+-- must never be trusted for `role`. Previously this function read `role`
+-- straight out of that metadata, letting anyone self-register as super_admin in
+-- any tenant they named.
+--
+-- Rules enforced below:
+--   * role  — ALWAYS 'student' on self-service signup. Privileged roles are
+--             assigned server-side (service role) after the profile exists.
+--   * tenant_id — must reference a real, active tenant, or signup is rejected
+--             with a clear error rather than a NOT NULL constraint violation.
 create or replace function handle_new_user()
 returns trigger
 language plpgsql security definer set search_path = public
 as $$
+declare
+  meta_tenant text := new.raw_user_meta_data ->> 'tenant_id';
+  resolved_tenant uuid;
 begin
+  if meta_tenant is null or meta_tenant = '' then
+    raise exception 'signup requires a tenant_id in user metadata';
+  end if;
+
+  begin
+    resolved_tenant := meta_tenant::uuid;
+  exception when invalid_text_representation then
+    raise exception 'signup tenant_id is not a valid uuid: %', meta_tenant;
+  end;
+
+  if not exists (
+    select 1 from tenants t where t.id = resolved_tenant and t.status = 'active'
+  ) then
+    raise exception 'signup tenant_id does not match an active tenant: %', resolved_tenant;
+  end if;
+
   insert into profiles (id, tenant_id, role, full_name, email)
   values (
     new.id,
-    (new.raw_user_meta_data ->> 'tenant_id')::uuid,
-    coalesce((new.raw_user_meta_data ->> 'role')::app_role, 'student'),
+    resolved_tenant,
+    -- Never read role from client metadata. Elevate server-side instead.
+    'student',
     new.raw_user_meta_data ->> 'full_name',
     new.email
   );

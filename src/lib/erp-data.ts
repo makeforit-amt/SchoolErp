@@ -51,25 +51,92 @@ export function parentsForStudent(studentId: string): Parent[] {
 }
 
 // -------- Teachers --------
+
+/** Shared across staff records. "Other" is accepted on intake forms. */
+export type Gender = "Male" | "Female" | "Other";
+
+export type TeacherStatus = "Active" | "On Leave" | "Inactive";
+
+export type TeacherQualification = {
+  id: string;
+  degree: string;
+  institution: string;
+  yearOfPassing: string;
+  percentage: string;
+};
+
+export type TeacherExperience = {
+  id: string;
+  organization: string;
+  designation: string;
+  /** ISO yyyy-mm-dd */
+  fromDate: string;
+  /** ISO yyyy-mm-dd */
+  toDate: string;
+};
+
+export type TeacherAcademicAllocation = {
+  id: string;
+  academicYear: string;
+  board: string;
+  /** Comma-separated class list as entered on the form, e.g. "VI, VII". */
+  classes: string;
+  sections: string;
+  subjects: string;
+  classTeacherAssignment: string;
+};
+
+/**
+ * Portal login linked to a teacher. `password` is only ever present on the
+ * in-flight create/update payload — it is never persisted onto the stored
+ * record (see teacherRepo in erp-store.ts).
+ */
+export type TeacherLoginAccount = {
+  userId: string;
+  username: string;
+  email: string;
+  password?: string;
+};
+
 export type Teacher = {
   id: string;
   employeeId: string;
   name: string;
-  gender: "Male" | "Female";
+  gender: Gender;
   department: string;
   designation: string;
   subjects: string[];
   classes: string[];
   isClassTeacher: boolean;
   classTeacherOf?: string;
+  /** Highest/primary qualification — derived from `qualifications[0]` on save. */
   qualification: string;
+  /** Total years of experience — derived from `experiences[]` on save. */
   experienceYears: number;
   workloadPerWeek: number;
   attendancePct: number;
   mobile: string;
   email: string;
-  status: "Active" | "On Leave" | "Inactive";
+  status: TeacherStatus;
   joinDate: string;
+
+  // --- Extended HR profile (optional: the 24 seeded records omit these) ---
+  teacherCode?: string;
+  /** base64 data URL so the photo survives a refresh without object URLs. */
+  photoUrl?: string;
+  dob?: string;
+  bloodGroup?: string;
+  school?: string;
+  branch?: string;
+  teacherType?: string;
+  employmentType?: string;
+  /** Date of joining as captured on the HR form (mirrors `joinDate`). */
+  joiningDate?: string;
+  reportingManager?: string;
+  loginAccount?: TeacherLoginAccount | null;
+  qualifications?: TeacherQualification[];
+  experiences?: TeacherExperience[];
+  academicAllocations?: TeacherAcademicAllocation[];
 };
 
 const departments = ["Mathematics", "Science", "English", "Social Studies", "Languages", "Computer Science", "Physical Education", "Arts"];
@@ -122,6 +189,8 @@ export const teachers: Teacher[] = Array.from({ length: 24 }, (_, i) => {
 export type Employee = {
   id: string;
   employeeId: string;
+  /** Portal login id, when one was created. Used for uniqueness checks. */
+  userId?: string;
   name: string;
   category: "Teaching" | "Non-Teaching" | "Admin" | "Accounts" | "Transport" | "Library" | "Support";
   department: string;
