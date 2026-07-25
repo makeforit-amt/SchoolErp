@@ -1,1 +1,0 @@
-import{t as e}from"./jsx-runtime-DUAcabCT.js";var t=e(),n=()=>(0,t.jsx)(`div`,{className:`p-6 text-sm text-muted-foreground`,children:`Parent not found.`});export{n as notFoundComponent};

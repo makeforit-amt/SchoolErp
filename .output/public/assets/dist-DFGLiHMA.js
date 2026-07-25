@@ -1,1 +1,0 @@
-import{i as e}from"./jsx-runtime-DUAcabCT.js";import{kt as t}from"./lucide-react-BXIwu2tX.js";var n=e(t(),1);function r(e){let t=n.useRef({value:e,previous:e});return n.useMemo(()=>(t.current.value!==e&&(t.current.previous=t.current.value,t.current.value=e),t.current.previous),[e])}export{r as t};
